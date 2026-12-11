@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Cobrinha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Caveat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1><span>Jogo da cobrinha</span></h1>
+
+    <div class="layout">
+      <div class="play">
+        <div class="board-wrap">
+          <canvas id="board" width="480" height="480" aria-label="Tabuleiro do jogo"></canvas>
+          <div id="overlay" class="overlay">
+            <div class="note">
+              <p id="overlay-title" class="overlay-title">Pronto?</p>
+              <p id="overlay-text">Aperte <kbd>Enter</kbd> ou toque em Jogar</p>
+              <form id="save-form" class="save-form" hidden>
+                <label for="player-name" class="visually-hidden">Seu nome</label>
+                <input id="player-name" type="text" maxlength="12" placeholder="Seu nome" autocomplete="off">
+                <button type="submit">Salvar no ranking</button>
+              </form>
+              <button id="start-btn" type="button">Jogar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="touch-controls">
+          <button data-dir="up" aria-label="Cima">▲</button>
+          <div>
+            <button data-dir="left" aria-label="Esquerda">◀</button>
+            <button data-dir="down" aria-label="Baixo">▼</button>
+            <button data-dir="right" aria-label="Direita">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side">
+        <dl class="scoreboard">
+          <div><dt>Pontos</dt><dd id="score">0</dd></div>
+          <div><dt>Nível</dt><dd id="level">1</dd></div>
+          <div><dt>Recorde</dt><dd id="best">0</dd></div>
+        </dl>
+
+        <div class="progress">
+          <span>Frutas neste nível</span>
+          <span id="progress" class="dots" aria-live="polite"></span>
+        </div>
+
+        <p class="help">Setas ou WASD movem a cobra. Espaço pausa. A cada 5 frutas você sobe de nível e ela fica mais rápida.</p>
+
+        <section class="ranking">
+          <h2>Ranking</h2>
+          <ol id="ranking-list"><li class="empty">Carregando…</li></ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

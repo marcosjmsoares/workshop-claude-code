@@ -1,0 +1,30 @@
+{
+  "receita_total": 971883.1,
+  "pedidos": 3020,
+  "unidades": 4322,
+  "ticket_medio": 321.8155960264901,
+  "itens_por_pedido": 1.4311258278145695,
+  "clientes_ativos": 50,
+  "clientes_cadastrados": 50,
+  "produtos_vendidos": 205,
+  "produtos_cadastrados": 215,
+  "periodo_inicio": "2025-12-13",
+  "periodo_fim": "2026-01-11",
+  "dias": 30,
+  "qualidade": {
+    "linhas_vendas": 3020,
+    "linhas_produtos": 215,
+    "linhas_clientes": 50,
+    "linhas_concorrentes": 728,
+    "concorrentes_reparadas": 1,
+    "concorrentes_descartadas": 0,
+    "vendas_produto_sem_cadastro": 20,
+    "receita_produto_sem_cadastro": 4240.01,
+    "produtos_sem_cadastro": 20,
+    "vendas_cliente_sem_cadastro": 0,
+    "datas_coleta_concorrentes": [
+      "2026-01-11"
+    ],
+    "vendas_preco_nulo": 0
+  }
+}

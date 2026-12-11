@@ -1,0 +1,49 @@
+nome_concorrente,dif_pct_media,produtos,pct_mais_baratos,categoria
+Amazon,8.3141,182,29.6703,TOTAL
+Magalu,8.7127,182,32.4176,TOTAL
+Mercado Livre,6.6808,181,35.9116,TOTAL
+Shopee,8.4952,183,25.6831,TOTAL
+Amazon,-1.4384,18,38.8889,Acessórios
+Amazon,2.7955,11,18.1818,Beleza
+Amazon,0.4024,28,35.7143,Casa
+Amazon,0.9535,18,44.4444,Cozinha
+Amazon,0.985,11,18.1818,Eletrônicos
+Amazon,-0.683,15,40.0,Esporte
+Amazon,2.8725,16,18.75,Games
+Amazon,0.1782,19,36.8421,Informática
+Amazon,1.8034,19,21.0526,Moda
+Amazon,99.9996,14,0.0,Tênis
+Amazon,-0.3319,13,38.4615,Áudio
+Magalu,1.1345,21,28.5714,Acessórios
+Magalu,1.4715,11,36.3636,Beleza
+Magalu,1.4136,27,29.6296,Casa
+Magalu,0.3933,15,26.6667,Cozinha
+Magalu,0.6925,8,25.0,Eletrônicos
+Magalu,-0.5892,16,50.0,Esporte
+Magalu,-1.6161,16,50.0,Games
+Magalu,1.4364,18,27.7778,Informática
+Magalu,0.2301,19,47.3684,Moda
+Magalu,99.9996,15,0.0,Tênis
+Magalu,0.0727,16,31.25,Áudio
+Mercado Livre,0.148,20,45.0,Acessórios
+Mercado Livre,1.1868,9,33.3333,Beleza
+Mercado Livre,0.3842,27,37.037,Casa
+Mercado Livre,-0.7765,15,40.0,Cozinha
+Mercado Livre,-1.3109,14,50.0,Eletrônicos
+Mercado Livre,0.1196,19,42.1053,Esporte
+Mercado Livre,0.3172,16,37.5,Games
+Mercado Livre,1.1793,20,25.0,Informática
+Mercado Livre,0.5443,14,35.7143,Moda
+Mercado Livre,99.9971,12,0.0,Tênis
+Mercado Livre,-1.5539,15,40.0,Áudio
+Shopee,2.1512,21,14.2857,Acessórios
+Shopee,-0.0321,10,30.0,Beleza
+Shopee,-1.1782,26,50.0,Casa
+Shopee,1.1084,14,28.5714,Cozinha
+Shopee,2.3597,11,18.1818,Eletrônicos
+Shopee,0.4966,18,27.7778,Esporte
+Shopee,1.0679,16,18.75,Games
+Shopee,1.5898,19,26.3158,Informática
+Shopee,0.4597,18,33.3333,Moda
+Shopee,99.9996,14,0.0,Tênis
+Shopee,2.1516,16,18.75,Áudio

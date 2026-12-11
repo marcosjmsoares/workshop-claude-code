@@ -1,0 +1,19 @@
+comandos uteis
+
+/init = : Analisa a estrutura do seu repositório (linguagens, frameworks e regras) e cria automaticamente o 
+arquivo CLAUDE.md na raiz do projeto. Esse arquivo serve como "memória persistente" e guia de regras que o 
+Claude lê em todas as sessões seguintes.
+
+/plan = criar pasta .llm e dentro dela salvar o arquivo prd.md com as informaçoes do projeto, e o /plan para 
+desenhar a solução antes de codar. Vai ler o arquivo claude.md e prd.md para entender o contexto para desenhar a solução.
+
+/code (tools entram aqui na maioria das vezes)= O Claude implementa o código baseado no plano aprovado.
+
+/code-review (ou /review)= Pede para a IA inspecionar o código alterado ou arquivos específicos em busca de bugs, 
+problemas de performance, falhas de segurança e aderência aos padrões do projeto.
+
+/commit(claude.md saves) = Ajuda a revisar as alterações feitas no código e preparar/executar o commit no Git 
+de forma contextualizada.
+
+cadastrando skill = adicionar na pasta raiz as pastas .claude/skills/nomeskill. acessar o site skillsmp.com para
+encontrar uma skill ja pronta.

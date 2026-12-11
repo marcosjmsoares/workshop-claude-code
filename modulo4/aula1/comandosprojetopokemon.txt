@@ -1,0 +1,26 @@
+1. Bootstrap
+mkdir booster-opener && cd booster-opener && git init
+uvx --from git+https://github.com/github/spec-kit.git specify init . --integration claude
+
+2. Constituição (1x por projeto)
+/speckit.constitution
+→ princípios: front-end puro (sem backend), persistência client-side, distribuição probabilística testável, responsividade obrigatória, assets organizados em disco
+
+3. Spec da feature — PROMPT COMPLETO DO POKÉMON TCG
+/speckit-specify Crie um jogo web de abrir boosters do Pokémon TCG. Antes de tudo, escreva um script Python (download_cards.py) que baixe todas as cartas do set 151 da API pokemontcg.io (filtro set.id:sv3pt5 no endpoint https://api.pokemontcg.io/v2/cards) e organize em ./assets/ nas 7 pastas a seguir mapeando as raridades da API: 01_comum (Common), 02_incomum (Uncommon), 03_raras (Rare, Rare Holo), 04_duplo_raras (Double Rare, Rare Ultra, Rare Holo EX/GX/V/VMAX), 05_arte_secreta (Illustration Rare), 06_duplo_arte_secreta (Special Illustration Rare, Rare Rainbow, Rare Secret), 07_legendaria (Hyper Rare); cada carta salva como .jpg dentro da pasta correspondente. Cada pacote tem 6 cartas únicas (nunca repete carta no mesmo pacote), exibidas em ordem da mais comum até a mais rara, com animação de revelação carta por carta. As 4 primeiras cartas são sempre comuns; a 5ª é incomum (90%) ou rara (10%); a 6ª segue a distribuição: comum 0%, incomum 0%, rara 60%, dupla rara 25%, arte secreta 10%, dupla arte secreta 4.5%, legendária 0.5%. Coleção persistente via LocalStorage com filtros por raridade e contagem de cópias. Front-end puro, responsivo, sem backend. Fora do escopo: trocas, batalhas, login, compra de boosters.
+
+4. Esclarecer ambiguidades
+/speckit.clarify
+→ "Cartas duplicadas no mesmo booster?" → nunca
+→ "Re-baixar imagens existentes?" → não, idempotente
+→ "Mostrar % de raridade ao usuário?" → não no MVP
+→ "Cartas removidas da API depois?" → mantém no LocalStorage
+
+5. Plano técnico
+/speckit.plan Python 3.11 puro com requests para o download script. HTML/CSS/JS vanilla sem framework. LocalStorage como única persistência. Pastas: scripts/, assets/ (gerada), web/ (index.html, styles.css, app.js).
+
+6. Quebrar em tarefas
+/speckit.tasks
+
+7. Implementar em fases (use sub-agents para [P])
+/speckit.implement Comece pela Phase 0 e siga em ordem. Use sub-agents em paralelo onde possível.

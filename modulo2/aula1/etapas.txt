@@ -1,0 +1,13 @@
+1- criado arquivo prd.md incluindo informação no claude desktop e pedindo o claude code para criar o arquivo prd
+2- validado prd.md, revisando as informações do prd.
+3- executado /init para criar o arquivo claude.md, onde tem o resumo do projeto e a cada vez q for chamado o agente, esse arquivo é lido.
+4-executar /plan para executar um plano de desenvolvimento do projeto atraves do prd.md
+5-comandos uteis
+/init=gera claude.md do seu projeto
+/help=lista todos os comandos
+/clear=zera o contexto
+/compact=resume, libera tokens
+/memory=ver/editar claude.md carregados
+/cost=tokens gastos na sessão
+6- plano aprovado e salvo em plano-desenvolvimento.md
+7- quiz implementado conforme o plano (logica + testes, 45 perguntas, UI, tema, recordes) - npm test: 26/26

@@ -1,0 +1,6 @@
+Scripts soltos. Análise não vira produto.
+
+Análise. Contexto + 3 frentes.
+
+/init, /plan desenvolva um plano para gerar um script de apresentacao em html, esse script faz as analises e monta o html
+

@@ -1,0 +1,5 @@
+Planilha suja. Erro silencioso.
+
+usar claude para limpar e padronizar dados da planilha.
+
+diagnostico, prompt, validacao e limpeza.

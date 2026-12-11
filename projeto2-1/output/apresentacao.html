@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análise de Vendas</title>
+<style>
+:root{--bg:#f7f8fa;--card:#ffffff;--fg:#1d2330;--muted:#5d6675;--border:#e3e6eb;--accent:#2a6fdb;
+--c1:#2a6fdb;--c2:#e8833a;--c3:#3aa676;--c4:#8b5cf6;--c5:#d9534f;--grid:#e3e6eb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--card:#1b2029;--fg:#e8ebf0;--muted:#9aa3ad;
+--border:#2b313c;--accent:#6aa0ff;--c1:#6aa0ff;--c2:#f0a060;--c3:#5cc48f;--c4:#a98bfa;--c5:#ef7a76;--grid:#2b313c}}
+*{box-sizing:border-box}
+html{scroll-snap-type:y mandatory}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+section{min-height:100vh;scroll-snap-align:start;padding:48px max(16px,5vw);display:flex;flex-direction:column;justify-content:center;gap:20px;
+border-bottom:1px solid var(--border)}
+h1{font-size:clamp(2rem,5vw,3.4rem);margin:0;line-height:1.1}
+h2{font-size:clamp(1.4rem,3vw,2.1rem);margin:0}
+.num{color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.capa{background:linear-gradient(135deg,var(--accent),var(--c4));color:#fff}
+.capa .sub{font-size:1.2rem;opacity:.9}
+.grid{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:24px;align-items:start}
+.grid.dois{grid-template-columns:1fr 1fr}
+ul,ol{margin:0;padding-left:1.2em}li{margin:.4em 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+.chart{position:relative;height:min(52vh,440px)}
+.chart-title{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .v{font-size:1.6rem;font-weight:700}.kpi .l{color:var(--muted);font-size:.85rem}
+.nota{color:var(--muted);font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.85rem;margin-top:12px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left}
+td:nth-child(n+3),th:nth-child(n+3){text-align:right}
+.conclusoes li{font-size:1.1rem}
+#pos{position:fixed;right:16px;bottom:12px;color:var(--muted);font-size:.8rem;background:var(--card);border:1px solid var(--border);
+border-radius:999px;padding:4px 10px}
+@media (max-width:900px){.grid,.grid.dois{grid-template-columns:1fr}html{scroll-snap-type:none}.chart{height:340px}}
+</style>
+</head>
+<body>
+<section class="capa"><div class="num">Apresentação · dados de e-commerce</div><h1>Análise de Vendas do E-commerce</h1><div class="sub">Período: 13/12/2025 a 11/01/2026 · 30 dias</div><div class="sub">Use ↓ / → para avançar</div></section><section><div class="num">02 / 13</div><h2>Visão geral</h2><div class="cards"><div class="card kpi"><div class="v">R$ 971,9 mil</div><div class="l">Receita total</div></div><div class="card kpi"><div class="v">3.020</div><div class="l">Pedidos</div></div><div class="card kpi"><div class="v">R$ 321,82</div><div class="l">Ticket médio</div></div><div class="card kpi"><div class="v">4.322</div><div class="l">Unidades vendidas</div></div><div class="card kpi"><div class="v">R$ 32,4 mil</div><div class="l">Receita média/dia</div></div><div class="card kpi"><div class="v">50 de 50</div><div class="l">Clientes ativos</div></div><div class="card kpi"><div class="v">205 de 215</div><div class="l">Produtos vendidos</div></div><div class="card kpi"><div class="v">1,43</div><div class="l">Itens por pedido</div></div></div><div class="card"><ul><li>3.020 pedidos em 30 dias: cerca de 101 pedidos por dia, volume muito estável.</li><li>Todos os 50 clientes cadastrados compraram no período: base pequena e muito recorrente.</li><li>Cada pedido tem um único produto (1 linha por venda), com média de 1,4 unidades.</li></ul></div></section><section><div class="num">03 / 13</div><h2>Evolução diária da receita</h2><div class="grid"><div class="card"><ul><li>Melhor dia: 14/12/2025 com R$ 40,7 mil; pior: 02/01/2026 com R$ 20,6 mil.</li><li>Média diária de R$ 32,4 mil, variação de 15% (desvio/média).</li><li>Segunda quinzena vs primeira: -4,6% de receita.</li></ul></div><div class="card"><div class="chart"><canvas data-id="0" role="img" aria-label="Evolução diária da receita"></canvas></div></div></div></section><section><div class="num">04 / 13</div><h2>Canais de venda</h2><div class="card"><ul><li>E-commerce gera 72,6% da receita (R$ 705,5 mil) com 2.155 pedidos.</li><li>Ticket médio do e-commerce (R$ 327,37) é 6,3% maior que o da loja física (R$ 307,97).</li><li>Loja física responde por 27,4% da receita.</li></ul></div><div class="grid dois"><div class="card"><div class="chart"><canvas data-id="1" role="img" aria-label="Canais de venda"></canvas></div></div><div class="card"><div class="chart"><canvas data-id="2" role="img" aria-label="Canais de venda"></canvas></div></div></div></section><section><div class="num">05 / 13</div><h2>Receita por categoria</h2><div class="grid"><div class="card"><ul><li>Moda lidera com 25,5% da receita; as 3 maiores (Moda, Áudio, Acessórios) somam 51,8%.</li><li>Maior ticket médio: Áudio (R$ 695,19). Casa tem mais pedidos (575) mas ticket de R$ 196,01.</li><li>Categoria sem nenhuma venda no período: Tênis (ver slide de preços).</li></ul></div><div class="card"><div class="chart"><canvas data-id="3" role="img" aria-label="Receita por categoria"></canvas></div></div></div></section><section><div class="num">06 / 13</div><h2>Produtos e marcas</h2><div class="card"><ul><li>Os 2 produtos líderes (Camisa Social e Fone de Ouvido Esportivo) somam 23,7% da receita.</li><li>O top 10 de produtos concentra 51,2% da receita, entre 205 produtos vendidos.</li><li>Mais vendido em unidades: Placa Mãe B450 (134 un., ticket R$ 176,92). Marca líder: Brastemp (16,6%).</li></ul></div><div class="grid dois"><div class="card"><p class="chart-title">Top 10 produtos por receita</p><div class="chart"><canvas data-id="4" role="img" aria-label="Top 10 produtos por receita"></canvas></div></div><div class="card"><p class="chart-title">Top 10 marcas por receita</p><div class="chart"><canvas data-id="5" role="img" aria-label="Top 10 marcas por receita"></canvas></div></div></div></section><section><div class="num">07 / 13</div><h2>Receita por estado</h2><div class="grid"><div class="card"><ul><li>Vendas em 22 UFs. Líder: AM com 8,2% (R$ 79,5 mil).</li><li>Os 5 maiores estados somam 36,1%: receita bem distribuída, puxada pelo nº de clientes em cada UF.</li><li>Maior receita por cliente: DF (R$ 26,7 mil/cliente).</li></ul></div><div class="card"><div class="chart"><canvas data-id="6" role="img" aria-label="Receita por estado"></canvas></div></div></div></section><section><div class="num">08 / 13</div><h2>Clientes: concentração (Pareto)</h2><div class="grid"><div class="card"><ul><li>Os 20% maiores clientes (10) geram 26,8% da receita: concentração baixa, sem dependência de poucos clientes.</li><li>Classe A (80% da receita) reúne 36 dos 50 clientes.</li><li>Frequência média de 60 pedidos por cliente no mês; 100% compram nos dois canais.</li></ul><table><thead><tr><th>Cliente</th><th>UF</th><th>Receita</th><th>Pedidos</th></tr></thead><tbody><tr><td>Ana Sophia Pereira</td><td>MG</td><td>R$ 30,7 mil</td><td>53</td></tr><tr><td>Melissa Pastor</td><td>AC</td><td>R$ 30,2 mil</td><td>68</td></tr><tr><td>Dr, Benício Gomes</td><td>AL</td><td>R$ 27,4 mil</td><td>72</td></tr><tr><td>Henrique da Conceição</td><td>DF</td><td>R$ 26,7 mil</td><td>77</td></tr><tr><td>Murilo da Mata</td><td>RR</td><td>R$ 26,1 mil</td><td>81</td></tr></tbody></table></div><div class="card"><div class="chart"><canvas data-id="7" role="img" aria-label="Clientes: concentração (Pareto)"></canvas></div></div></div></section><section><div class="num">09 / 13</div><h2>Quando os clientes compram</h2><div class="grid"><div class="card"><ul><li>Melhor dia da semana (média por dia): Qua (R$ 34,8 mil); mais fraco: Sex (R$ 27,7 mil).</li><li>Tarde e noite concentram 73,9% da receita; madrugada só 1,4%.</li><li>Campanhas e atendimento devem priorizar o período das 12h às 24h.</li></ul></div><div class="card"><div class="chart"><canvas data-id="8" role="img" aria-label="Quando os clientes compram"></canvas></div></div></div></section><section><div class="num">10 / 13</div><h2>Preço vs concorrência</h2><div class="card"><ul><li>De 215 produtos monitorados: 6 mais baratos, 181 na média e 28 mais caros que a média dos concorrentes.</li><li>Tênis: todos os 15 produtos custam ~100% acima da concorrência (o dobro do preço) e não tiveram nenhuma venda. Forte indício de erro de preço.</li><li>Sem Tênis, nossos preços ficam em média 0,4% acima da média do mercado; concorrente mais agressivo: Shopee.</li></ul><p class="nota">Snapshot de preços coletado em 11/01/2026.</p></div><div class="grid dois"><div class="card"><p class="chart-title">Posição de preço por categoria (nº de produtos)</p><div class="chart"><canvas data-id="9" role="img" aria-label="Posição de preço por categoria (nº de produtos)"></canvas></div></div><div class="card"><p class="chart-title">Nosso preço vs concorrente (dif. média %, sem Tênis)</p><div class="chart"><canvas data-id="10" role="img" aria-label="Nosso preço vs concorrente (dif. média %, sem Tênis)"></canvas></div></div></div></section><section><div class="num">11 / 13</div><h2>Desconto praticado vs preço de tabela</h2><div class="grid"><div class="card"><ul><li>Desconto médio de 3,4% sobre o preço de tabela: R$ 34,0 mil deixados na mesa no período.</li><li>Cerca de 38% das vendas saem abaixo do preço de tabela.</li><li>Maior desconto: Áudio na loja física (12,1%). Revisar a política de desconto do canal.</li></ul></div><div class="card"><div class="chart"><canvas data-id="11" role="img" aria-label="Desconto praticado vs preço de tabela"></canvas></div></div></div></section><section><div class="num">12 / 13</div><h2>Qualidade dos dados</h2><div class=""><div class="card"><ul><li>20 vendas (R$ 4,2 mil) referem 20 produtos que não existem no cadastro: mantidas como “Sem cadastro”.</li><li>1 linha do arquivo de concorrentes estava com todos os campos no 1º campo (separados por espaços) e foi reparada.</li><li>Preços usam separadores decimais diferentes entre arquivos (ponto em produtos, vírgula em vendas/concorrentes): normalizados.</li><li>Preços de concorrentes vêm de um único dia: a comparação é um retrato, não uma tendência.</li><li>Marcas e produtos não batem em vários casos (ex.: “Camisa Social” da Brastemp): revisar o cadastro.</li></ul></div></div></section><section><div class="num">13 / 13</div><h2>Conclusões e recomendações</h2><div class="conclusoes"><div class="card"><ol><li>E-commerce é o motor (73% da receita) e tem ticket maior: priorizar investimento no canal digital.</li><li>Moda, Áudio, Acessórios somam 52% da receita: proteger estoque e preço dessas categorias.</li><li>Corrigir urgentemente os preços de Tênis (≈2× o mercado, zero vendas): receita potencial perdida.</li><li>Revisar descontos, sobretudo Áudio na loja física: o desconto médio de 3,4% custou R$ 34,0 mil.</li><li>Concentrar campanhas à tarde/noite (12h–24h) e reforçar a Sex, o dia da semana mais fraco.</li><li>Base de clientes pequena e fiel (50 ativos): programas de fidelidade e aquisição de novos clientes são o próximo passo.</li><li>Saneamento de cadastro (produtos órfãos, marcas inconsistentes) e coleta contínua de preços de concorrentes.</li></ol></div></div></section>
+<div id="pos"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>const CHARTS = [{"type": "line", "money": true, "labels": ["13/12", "14/12", "15/12", "16/12", "17/12", "18/12", "19/12", "20/12", "21/12", "22/12", "23/12", "24/12", "25/12", "26/12", "27/12", "28/12", "29/12", "30/12", "31/12", "01/01", "02/01", "03/01", "04/01", "05/01", "06/01", "07/01", "08/01", "09/01", "10/01", "11/01"], "datasets": [{"label": "E-commerce", "data": [18480.09, 29075.29, 29130.92, 23942.8, 29904.29, 23212.35, 19505.1, 34104.94, 21492.79, 30639.89, 21946.28, 25764.2, 28413.75, 18804.09, 23964.68, 23219.07, 16533.23, 16268.74, 23962.95, 30926.82, 13963.66, 21184.87, 20437.77, 24911.55, 26530.8, 23966.54, 25404.03, 16510.42, 21925.14, 21359.16]}, {"label": "Loja física", "data": [7306.47, 11665.19, 7278.17, 6851.41, 8205.69, 5623.63, 16376.03, 3898.26, 8061.15, 8833.2, 8543.92, 6467.88, 6953.99, 6948.95, 5937.72, 11186.99, 12369.32, 11734.82, 8006.96, 9390.49, 6675.4, 15274.75, 6874.76, 6084.92, 12310.42, 12735.91, 6922.1, 11916.12, 9108.46, 6853.81]}, {"label": "Total", "data": [25786.56, 40740.48, 36409.09, 30794.21, 38109.98, 28835.98, 35881.13, 38003.2, 29553.94, 39473.09, 30490.2, 32232.08, 35367.74, 25753.04, 29902.4, 34406.06, 28902.55, 28003.56, 31969.91, 40317.31, 20639.06, 36459.62, 27312.53, 30996.47, 38841.22, 36702.45, 32326.13, 28426.54, 31033.6, 28212.97]}]}, {"type": "doughnut", "money": true, "labels": ["E-commerce", "Loja física"], "datasets": [{"label": "Receita", "data": [705486.21, 266396.89]}]}, {"type": "bar", "money": true, "labels": ["E-commerce", "Loja física"], "datasets": [{"label": "Ticket médio", "data": [327.37, 307.97]}]}, {"type": "bar", "horizontal": true, "stacked": true, "money": true, "labels": ["Moda", "Áudio", "Acessórios", "Casa", "Cozinha", "Beleza", "Eletrônicos", "Informática", "Games", "Esporte", "Sem cadastro"], "datasets": [{"label": "E-commerce", "data": [173552.49, 99451.99, 97712.65, 81924.38, 53512.83, 52364.13, 43184.87, 43676.11, 36353.87, 21712.47, 2040.42]}, {"label": "Loja física", "data": [74571.66, 35415.3, 23197.29, 30780.14, 31547.06, 14488.39, 19641.41, 17734.76, 13822.17, 2999.12, 2199.59]}]}, {"type": "bar", "horizontal": true, "money": true, "title": "Top 10 produtos por receita", "labels": ["Camisa Social", "Fone de Ouvido Esportivo", "Necessaire", "Persiana Vertical", "Calça Jeans Skinny", "Condicionador Hidratante", "Shorts Jeans", "Garrafa Térmica 1L", "Notebook Inspiron 15", "Vestido Floral"], "datasets": [{"label": "Receita", "data": [115794.92, 114268.47, 63668.43, 42310.56, 41313.34, 31587.75, 28431.49, 21498.06, 20813.53, 17842.0]}]}, {"type": "bar", "horizontal": true, "money": true, "title": "Top 10 marcas por receita", "labels": ["Brastemp", "Consul", "Xiaomi", "Asus", "Sony", "Motorola", "Apple", "Samsung", "Electrolux", "LG"], "datasets": [{"label": "Receita", "data": [161012.51, 128622.39, 100598.85, 94236.36, 60184.38, 58604.13, 45403.32, 44897.5, 44490.31, 33985.33]}]}, {"type": "bar", "money": true, "labels": ["AM", "TO", "PA", "AC", "SP", "RS", "GO", "MT", "MG", "CE", "SE", "AL", "MA", "MS", "ES", "DF", "RR", "RJ", "PB", "PE", "AP", "PR"], "datasets": [{"label": "Receita", "data": [79474.67, 71055.63, 70003.51, 69833.78, 60898.63, 60727.1, 57898.59, 57431.13, 51955.58, 49133.23, 44631.43, 44340.2, 38173.2, 37081.14, 34087.97, 26687.99, 26091.64, 24750.17, 20861.16, 19024.24, 14425.28, 13316.83]}]}, {"type": "pareto", "money": true, "labels": ["Ana Pereira", "Melissa Pastor", "Dr, Gomes", "Henrique Conceição", "Murilo Mata", "Dra, Pacheco", "Josué Souza", "Srta, Siqueira", "Bella Borges", "Vitor Luz", "Srta, Sousa", "Alana Teixeira", "Agatha Silveira", "Cecília Luz", "João Porto", "Sophia Monteiro", "Nina Moura", "Amanda Novais", "Ana Camargo", "Calebe Fogaça", "Sra, Teixeira", "Luigi Camargo", "Sr, Vargas", "Beatriz Garcia", "Gustavo Rios", "Dr, Rezende", "Sra, Campos", "Sr, Sá", "Ana Alves", "João Aparecida", "Rafael Porto", "Eduardo Cunha", "Maria Oliveira", "Elisa Freitas", "Otávio Fernandes", "Elisa Martins", "Ana Aparecida", "Luiz Câmara", "Cauã Rocha", "Miguel Ramos", "Dra, Pastor", "Maya Castro", "Heitor Nunes", "Sr, Barros", "Ísis Leão", "Heloísa Andrade", "Bruno Novaes", "Isabelly Câmara", "Emanuel Vieira", "Yuri Albuquerque"], "datasets": [{"label": "Receita", "data": [30716.63, 30211.93, 27424.23, 26687.99, 26091.64, 25454.83, 24750.17, 23674.1, 22865.99, 22734.53, 21960.13, 21609.35, 21445.08, 21335.05, 21238.95, 21205.9, 21109.53, 21009.39, 20861.16, 20596.14, 20065.6, 20052.82, 19671.39, 19530.47, 19185.31, 19024.24, 19000.14, 18722.52, 18583.2, 18436.2, 18321.18, 18286.8, 17357.77, 17289.51, 17163.3, 16924.67, 16915.97, 16836.38, 16563.85, 16550.54, 15435.67, 15186.43, 15121.01, 14425.28, 13407.52, 13316.83, 13169.93, 12976.16, 11714.4, 9665.29]}, {"label": "% acumulado", "data": [3.2, 6.3, 9.1, 11.8, 14.5, 17.1, 19.7, 22.1, 24.5, 26.8, 29.1, 31.3, 33.5, 35.7, 37.9, 40.1, 42.2, 44.4, 46.5, 48.7, 50.7, 52.8, 54.8, 56.8, 58.8, 60.8, 62.7, 64.6, 66.6, 68.5, 70.3, 72.2, 74.0, 75.8, 77.5, 79.3, 81.0, 82.8, 84.5, 86.2, 87.8, 89.3, 90.9, 92.4, 93.7, 95.1, 96.5, 97.8, 99.0, 100.0]}]}, {"type": "bar", "stacked": true, "money": true, "labels": ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"], "datasets": [{"label": "Madrugada (0-6h)", "data": [1215.49, 875.23, 2638.0, 1958.39, 1081.46, 2813.9, 2791.78]}, {"label": "Manhã (6-12h)", "data": [41456.11, 26031.37, 28955.26, 34926.11, 34987.47, 37645.42, 35905.9]}, {"label": "Tarde (12-18h)", "data": [37200.75, 51878.59, 51968.44, 50854.43, 34720.09, 63342.38, 57833.51]}, {"label": "Noite (18-24h)", "data": [55908.85, 49344.0, 55452.72, 49108.23, 39910.75, 57383.68, 63694.79]}]}, {"type": "bar", "horizontal": true, "stacked": true, "title": "Posição de preço por categoria (nº de produtos)", "labels": ["Acessórios", "Beleza", "Casa", "Cozinha", "Eletrônicos", "Esporte", "Games", "Informática", "Moda", "Tênis", "Áudio"], "datasets": [{"label": "Mais barato (>5% abaixo)", "data": [1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1]}, {"label": "Na média (±5%)", "data": [20, 11, 29, 17, 14, 18, 16, 19, 20, 0, 17]}, {"label": "Mais caro (>5% acima)", "data": [2, 1, 0, 3, 0, 1, 2, 2, 2, 15, 0]}], "colors": ["#3aa676", "#9aa3ad", "#d9534f"]}, {"type": "bar", "percent": true, "title": "Nosso preço vs concorrente (dif. média %, sem Tênis)", "labels": ["Amazon", "Magalu", "Mercado Livre", "Shopee"], "datasets": [{"label": "Diferença %", "data": [0.75, 0.46, 0.02, 1.02]}]}, {"type": "bar", "percent": true, "labels": ["Áudio", "Esporte", "Cozinha", "Games", "Eletrônicos", "Casa", "Moda", "Beleza", "Acessórios", "Informática"], "datasets": [{"label": "E-commerce", "data": [2.98, 4.93, 3.47, 3.46, 2.63, 3.07, 3.42, 2.78, 2.46, 2.72]}, {"label": "Loja física", "data": [12.1, 2.48, 3.86, 3.44, 3.95, 2.86, 1.9, 2.77, 3.49, 1.9]}]}];
+
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const PAL = ['--c1','--c2','--c3','--c4','--c5'].map(css);
+const brl = v => 'R$ ' + Number(v).toLocaleString('pt-BR',{maximumFractionDigits:0});
+const brlFull = v => Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const pctf = v => Number(v).toLocaleString('pt-BR',{maximumFractionDigits:1}) + '%';
+Chart.defaults.color = css('--muted');
+Chart.defaults.borderColor = css('--grid');
+Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+
+function build(el, s){
+  const colors = s.colors || PAL;
+  const fmtTick = s.money ? brl : s.percent ? pctf : (v => v);
+  const fmtTip = s.money ? brlFull : s.percent ? pctf : (v => v);
+  const horiz = !!s.horizontal;
+  let type = s.type, datasets, options = {responsive:true, maintainAspectRatio:false,
+    plugins:{legend:{display: s.datasets.length > 1 || type==='doughnut', position:'bottom'},
+      tooltip:{callbacks:{label: c => `${c.dataset.label}: ${fmtTip(c.raw)}`}}}};
+  if (type === 'doughnut'){
+    datasets = s.datasets.map(d => ({...d, backgroundColor: colors, borderColor: css('--card')}));
+    options.plugins.tooltip.callbacks.label = c => `${c.label}: ${fmtTip(c.raw)}`;
+  } else if (type === 'pareto'){
+    type = 'bar';
+    datasets = [
+      {...s.datasets[0], backgroundColor: colors[0], yAxisID:'y', order:2},
+      {...s.datasets[1], type:'line', borderColor: colors[1], backgroundColor: colors[1], yAxisID:'y1', pointRadius:0, order:1,
+       tooltip:{callbacks:{label: c => `% acumulado: ${pctf(c.raw)}`}}}];
+    options.plugins.legend.display = true;
+    options.scales = {x:{ticks:{display:false},grid:{display:false}},
+      y:{ticks:{callback: brl}}, y1:{position:'right', min:0, max:100, grid:{display:false}, ticks:{callback: pctf}}};
+    options.plugins.tooltip.callbacks.label = c => c.datasetIndex ? `% acumulado: ${pctf(c.raw)}` : `Receita: ${brlFull(c.raw)}`;
+  } else {
+    datasets = s.datasets.map((d,i) => ({...d,
+      backgroundColor: s.datasets.length === 1 && s.percent ? d.data.map(v => v < 0 ? colors[2] : colors[4] || colors[1]) : colors[i % colors.length],
+      borderColor: colors[i % colors.length], borderRadius: type==='bar' ? 4 : 0,
+      pointRadius: type==='line' ? 2 : undefined, tension: .25,
+      borderWidth: type==='line' ? (d.label==='Total' ? 3 : 2) : 0}));
+    const val = {ticks:{callback: fmtTick}, stacked: !!s.stacked, beginAtZero:true};
+    const cat = {stacked: !!s.stacked, grid:{display:false}, ticks:{autoSkip: !horiz}};
+    if (horiz){ options.indexAxis = 'y'; options.scales = {x: val, y: cat}; }
+    else options.scales = {x: cat, y: val};
+  }
+  new Chart(el, {type, data:{labels: s.labels, datasets}, options});
+}
+
+const lazy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting && !e.target.dataset.done){
+    e.target.dataset.done = 1; build(e.target, CHARTS[e.target.dataset.id]); lazy.unobserve(e.target);
+  }}), {rootMargin:'200px'});
+document.querySelectorAll('canvas[data-id]').forEach(c => lazy.observe(c));
+
+const secs = [...document.querySelectorAll('section')];
+const pos = document.getElementById('pos');
+const atual = () => secs.reduce((b,s,i) => Math.abs(s.getBoundingClientRect().top) < Math.abs(secs[b].getBoundingClientRect().top) ? i : b, 0);
+const upd = () => pos.textContent = `${atual()+1} / ${secs.length}`;
+addEventListener('scroll', upd, {passive:true}); upd();
+addEventListener('keydown', e => {
+  const k = e.key; let d = 0;
+  if (['ArrowRight','ArrowDown','PageDown',' '].includes(k)) d = 1;
+  if (['ArrowLeft','ArrowUp','PageUp'].includes(k)) d = -1;
+  if (!d) return;
+  e.preventDefault();
+  const i = Math.min(secs.length-1, Math.max(0, atual()+d));
+  secs[i].scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+id_produto,nome_produto,categoria,marca,receita,pedidos,unidades,ticket_medio,pct_receita,ranking
+prd_d22d1b8b1502,Camisa Social,Moda,Brastemp,115794.92,72,103,1608.2628,11.9145,receita
+prd_f063f46a7ef8,Fone de Ouvido Esportivo,Áudio,Consul,114268.47,64,85,1785.4448,11.7574,receita
+prd_6d4e3b1efd0c,Necessaire,Acessórios,Xiaomi,63668.43,41,57,1552.8885,6.551,receita
+prd_334f4a32f979,Persiana Vertical,Casa,Motorola,42310.56,65,108,650.9317,4.3535,receita
+prd_645f7859f379,Calça Jeans Skinny,Moda,Asus,41313.34,62,88,666.3442,4.2509,receita
+prd_afd58e5fd09d,Condicionador Hidratante,Beleza,Asus,31587.75,54,71,584.9583,3.2502,receita
+prd_d500fa66507e,Shorts Jeans,Moda,Electrolux,28431.49,52,76,546.7594,2.9254,receita
+prd_8b22fd85d500,Garrafa Térmica 1L,Cozinha,Sony,21498.06,53,69,405.6238,2.212,receita
+prd_385035a5bc20,Notebook Inspiron 15,Eletrônicos,Adidas,20813.53,63,98,330.3735,2.1416,receita
+prd_b7490508211e,Vestido Floral,Moda,Apple,17842.0,64,84,278.7812,1.8358,receita
+prd_bf5d8671f7a9,Placa Mãe B450,Informática,Brastemp,15569.17,88,134,176.9224,1.602,unidades
+prd_2293732b7542,Cortina Blackout,Casa,Xiaomi,8733.04,85,130,102.7416,0.8986,unidades
+prd_4ee65ed59110,Frigideira Antiaderente,Cozinha,Philips,5061.36,84,124,60.2543,0.5208,unidades
+prd_2cbafff50c72,Sabonete Facial,Beleza,Nike,10826.78,73,112,148.3121,1.114,unidades
+prd_686e2aab873d,Blusa de Frio,Moda,Philips,9589.86,70,110,136.998,0.9867,unidades
+prd_334f4a32f979,Persiana Vertical,Casa,Motorola,42310.56,65,108,650.9317,4.3535,unidades
+prd_30518d908a92,Cinto de Couro,Acessórios,Asus,8410.78,70,107,120.154,0.8654,unidades
+prd_a4025bac91a7,Óculos de Sol,Acessórios,Xiaomi,5321.61,69,104,77.1248,0.5476,unidades
+prd_d22d1b8b1502,Camisa Social,Moda,Brastemp,115794.92,72,103,1608.2628,11.9145,unidades
+prd_045813f96891,Cardigan de Lã,Moda,LG,13898.58,62,102,224.1706,1.4301,unidades

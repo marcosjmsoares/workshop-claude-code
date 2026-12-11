@@ -1,0 +1,10 @@
+hook=Um hook é uma estrutura configurada para executar uma tarefa 
+pré-determinada de forma automática sempre que um evento específico acontece.
+
+prompt para gerar teste unitario com base no codigo:
+
+'''
+Voce é um especialista em python e deve criar um teste unitario baseado no codigo abaixo.
+
+codigo:
+'''

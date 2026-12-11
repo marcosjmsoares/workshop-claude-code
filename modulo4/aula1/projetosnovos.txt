@@ -1,0 +1,789 @@
+Projeto A — Observatório da Rede de Saúde do Espírito Santo
+Pergunta principal:
+
+Como os estabelecimentos de saúde estão distribuídos entre os municípios do Espírito Santo?
+
+Fontes propostas:
+
+CNES: cadastro de estabelecimentos de saúde.
+
+IBGE: municípios, UFs e divisões territoriais.
+
+MVP proposto:
+
+Filtro por município e tipo de estabelecimento.
+
+Indicadores de quantidade de estabelecimentos.
+
+Comparação entre municípios.
+
+Distribuição entre estabelecimentos que atendem ou não ao SUS, quando o atributo estiver disponível no recurso escolhido.
+
+Tabela pesquisável e download dos dados tratados.
+
+Página de metodologia, origem e data de extração. A consulta pública do CNES apresenta atributos como município, natureza jurídica e atendimento ao SUS.
+
+Diferencial de engenharia:
+
+text
+raw: arquivos originais e metadados de extração
+bronze: leitura e tipagem inicial
+silver: municípios e categorias padronizados
+gold: agregações utilizadas no dashboard
+Critérios que eu colocaria na especificação:
+
+Código CNES tratado como identificador, sem conversão indiscriminada para número.
+
+Granularidade explicitada antes de definir uma chave única.
+
+Município identificado por código, não apenas pelo nome.
+
+Total dos gráficos conciliado com a tabela filtrada.
+
+Snapshot atual não apresentado como histórico.
+
+Valores ausentes apresentados como desconhecidos, não convertidos automaticamente em “não”.
+
+Evolução possível: adicionar o conjunto de hospitais e leitos, que também aparece no portal de dados do SUS. Não interpretaria leitos cadastrados como vagas disponíveis em tempo real.
+
+Complexidade proposta: média.
+
+Nome de repositório:
+es-saude-observatorio
+
+
+-------------------------------------------------------------------------
+
+speckit-constitution	Define os princípios do projeto, normalmente em .specify/memory/constitution.md.
+speckit-specify	Cria a especificação funcional em spec.md. .specify é uma pasta de suporte do toolkit, não o arquivo de especificação.
+speckit-clarify	Faz perguntas e incorpora as respostas à especificação; não significa criar um arquivo chamado /speckit-clarify.
+speckit-plan	Produz o plano técnico e os artefatos de projeto.
+speckit-tasks	Produz as tarefas ordenadas em tasks.md.
+speckit-implement	Executa as tarefas respeitando as dependências.
+
+
+
+----------------------------------------------------------------------
+
+
+# Observatório da Rede de Saúde do Espírito Santo
+
+## Guia de execução no Claude com Spec Kit
+
+Execute os seis blocos abaixo separadamente, revisando o resultado de cada etapa antes de continuar.
+
+A nomenclatura dos comandos depende da integração instalada. Este documento usa `/speckit-constitution`, como solicitado. Se sua instalação utilizar ponto, substitua por `/speckit.constitution`, `/speckit.specify`, `/speckit.clarify`, `/speckit.plan`, `/speckit.tasks` e `/speckit.implement`.
+
+### Artefatos e responsabilidades
+
+| Etapa | Finalidade |
+|---|---|
+| constitution | Define princípios e restrições, normalmente em `.specify/memory/constitution.md`. |
+| specify | Cria a especificação funcional em `spec.md`. `.specify` é uma pasta de suporte do toolkit, não o arquivo de especificação. |
+| clarify | Faz perguntas e incorpora respostas à especificação; não cria um arquivo chamado `/speckit-clarify`. |
+| plan | Produz o plano técnico e os artefatos de projeto. |
+| tasks | Produz tarefas ordenadas em `tasks.md`. |
+| implement | Executa tarefas respeitando dependências. |
+
+---
+
+## 1. Constituição — princípios e restrições
+
+```text
+/speckit-constitution
+
+Crie a constituição do projeto "Observatório da Rede de Saúde
+do Espírito Santo".
+
+O projeto é um produto de dados públicos para portfólio profissional.
+Ele deverá permitir explorar a distribuição dos estabelecimentos
+de saúde do Espírito Santo, utilizando dados oficiais do CNES
+e referências territoriais do IBGE.
+
+Defina princípios objetivos, verificáveis e aplicáveis às etapas
+de especificação, planejamento, implementação e revisão.
+
+1. Confiabilidade e rastreabilidade
+- Todo indicador deve possuir definição, granularidade, fórmula,
+  unidade e fonte documentadas.
+- Registrar a origem, data da extração, competência da fonte quando
+  disponível e versão dos dados publicados.
+- Nunca inventar campos, endpoints, classificações ou resultados.
+- Validar a disponibilidade real dos recursos oficiais antes
+  de depender deles na implementação.
+- Distinguir data de extração de competência dos dados.
+- Não apresentar um snapshot como série histórica.
+
+2. Semântica e qualidade dos dados
+- Tratar identificadores como texto quando necessário para
+  preservar zeros à esquerda.
+- Não converter valores desconhecidos em zero, falso ou "não".
+- Definir a granularidade antes de estabelecer chaves e regras
+  de deduplicação.
+- Não remover duplicidades silenciosamente.
+- Conciliar indicadores, gráficos, tabelas e arquivos exportados.
+- Documentar exclusões, registros rejeitados e limitações.
+- Diferenciar falhas críticas de avisos de qualidade.
+
+3. Arquitetura compatível com GitHub Pages
+- A aplicação publicada deve funcionar como site estático.
+- Processamento Python deve ocorrer antes da publicação.
+- Não depender de backend, banco de dados ativo ou servidor Python
+  para o visitante utilizar o site.
+- Não expor credenciais ou chaves de API no navegador.
+- O MVP não terá chatbot nem chamadas de IA em tempo de navegação.
+
+4. Escopo e simplicidade
+- Entregar primeiro um MVP útil e reproduzível.
+- Não introduzir Airflow, PostgreSQL, Kubernetes ou serviços pagos
+  sem necessidade demonstrada e decisão registrada.
+- Não implementar previsão, ranking de qualidade assistencial,
+  recomendação médica ou disponibilidade de vagas em tempo real.
+- Novas funcionalidades devem passar por atualização da especificação.
+
+5. Segurança e publicação responsável
+- Utilizar somente fontes públicas com condições de uso verificadas.
+- Registrar licenças e atribuições por recurso.
+- Não incluir dados de pacientes nem dados pessoais de profissionais.
+- Selecionar apenas os campos necessários ao objetivo do produto.
+- Publicar somente os dados e artefatos aprovados para divulgação.
+- Manter segredos fora do repositório e fornecer .env.example
+  somente se variáveis de ambiente forem necessárias.
+
+6. Testabilidade e reprodutibilidade
+- Regras de negócio e transformações devem possuir testes.
+- Testes de pull request devem usar fixtures e não depender
+  da disponibilidade da fonte externa.
+- Separar testes automatizados locais de verificações reais
+  das fontes públicas.
+- Dependências e instruções de execução devem ser reproduzíveis.
+- A execução repetida com as mesmas entradas e configuração
+  deve gerar resultados semanticamente equivalentes.
+
+7. Experiência do usuário
+- Interface em português do Brasil.
+- Layout responsivo e navegação por teclado.
+- Não depender apenas de cor para transmitir informação.
+- Exibir estados de carregamento, ausência de dados e erro.
+- Informar fonte, competência quando disponível e data de atualização.
+- Não confundir ausência de registros com ausência de serviços
+  de saúde no território.
+
+8. Governança do trabalho com agentes
+- Especificações aprovadas são a referência para implementação.
+- O agente não pode declarar testes, downloads ou deploys
+  bem-sucedidos sem execução e evidência.
+- Bloqueios devem ser registrados, nunca ocultados com dados fictícios.
+- Fixtures sintéticas são permitidas nos testes, devidamente
+  identificadas; não podem ser publicadas como dados oficiais.
+- Agentes paralelos devem ter responsabilidades e arquivos
+  de atuação delimitados.
+- Alterações incompatíveis com contratos exigem revisão do plano.
+- Nenhum agente deve realizar push, publicação ou mudança destrutiva
+  sem autorização explícita.
+
+Organize a constituição com princípios, justificativas,
+critérios de conformidade e regras de alteração.
+Não implemente código de negócio nesta etapa.
+```
+
+## 2. Especificação — o que o produto deve fazer
+
+```text
+/speckit-specify
+
+Especifique o MVP do projeto "Observatório da Rede de Saúde
+do Espírito Santo", respeitando a constituição.
+
+CONTEXTO
+
+Sou um profissional de dados e BI com experiência hospitalar.
+Quero construir um produto público de portfólio que demonstre
+integração de dados, qualidade, indicadores e visualização,
+com desenvolvimento orientado a especificações.
+
+O produto permitirá explorar a distribuição dos estabelecimentos
+de saúde do Espírito Santo.
+
+FONTES PRETENDIDAS
+
+- Dados oficiais públicos do CNES para estabelecimentos.
+- Dados oficiais do IBGE para municípios e UF.
+- Campos específicos e classificações precisam ser confirmados
+  na investigação das fontes.
+- Não presumir que recursos distintos tenham a mesma competência
+  ou a mesma granularidade.
+
+PÚBLICO-ALVO
+
+- Profissionais de BI e engenharia de dados.
+- Gestores e analistas interessados em distribuição territorial.
+- Recrutadores que desejem avaliar o projeto e sua metodologia.
+
+ESCOPO DO MVP
+
+1. Visão geral do Espírito Santo
+- Quantidade de estabelecimentos conforme a regra de inclusão.
+- Quantidade de municípios com estabelecimentos no conjunto publicado.
+- Distribuição por município.
+- Distribuição por tipo de estabelecimento, se houver classificação
+  oficial disponível.
+- Distribuição por atendimento ao SUS, se o atributo estiver disponível.
+
+2. Filtros
+- Município, com seleção única no MVP.
+- Tipo de estabelecimento, se disponível.
+- Situação de atendimento ao SUS, se disponível.
+- Combinação dos filtros.
+- Ação para limpar todos os filtros.
+
+3. Visualizações
+- Gráfico de quantidade de estabelecimentos por município.
+- Gráfico por tipo de estabelecimento, se disponível.
+- Indicadores e gráficos devem respeitar os mesmos filtros.
+- Não implementar mapa no MVP.
+
+4. Tabela exploratória
+- Identificador CNES.
+- Nome do estabelecimento.
+- Município.
+- Tipo de estabelecimento, se disponível.
+- Situação de atendimento ao SUS, se disponível.
+- Busca por nome e identificador.
+- Ordenação e paginação.
+- Campos opcionais indisponíveis não podem ser inventados.
+
+5. Download
+- Exportar em CSV os registros correspondentes aos filtros
+  e à busca atuais, não apenas a página visível.
+- Informar claramente que o arquivo corresponde ao recorte atual.
+- Documentar codificação, separador e campos.
+
+6. Transparência
+- Página ou seção de metodologia.
+- Fontes e links dos recursos efetivamente utilizados.
+- Data e hora da extração.
+- Competência dos dados, quando disponível.
+- Regra de inclusão dos estabelecimentos.
+- Definição de cada indicador.
+- Limitações e qualidade dos dados.
+- Explicação de que o cadastro não representa disponibilidade
+  assistencial ou vagas em tempo real.
+- Links para repositório e documentação.
+
+REGRAS FUNCIONAIS
+
+- O recorte publicado deve conter somente estabelecimentos
+  associados ao Espírito Santo.
+- O identificador territorial deve ser padronizado antes da junção.
+- A contagem deve respeitar a granularidade aprovada.
+- A busca deve integrar o mesmo estado de seleção usado
+  pelos indicadores, gráficos, tabela e download.
+- Valores desconhecidos devem aparecer como "Não informado"
+  ou equivalente claramente definido.
+- Falta de dados não deve ser interpretada automaticamente
+  como inexistência de estabelecimento.
+- Sem resultado deve produzir estado vazio explicativo.
+
+FORA DO ESCOPO
+
+- Histórico e evolução temporal.
+- Comparação de competências diferentes.
+- Indicadores por habitante.
+- Leitos, ocupação e vagas disponíveis.
+- Dados individuais de pacientes e profissionais.
+- Login e cadastro.
+- Chatbot.
+- Previsão e avaliação de qualidade assistencial.
+- Backend em produção.
+- Mapa interativo.
+
+CRITÉRIOS DE ACEITAÇÃO
+
+Escreva cenários Given/When/Then para:
+- carregar a visão geral;
+- selecionar município;
+- combinar filtros;
+- pesquisar estabelecimento;
+- limpar filtros;
+- visualizar valores desconhecidos;
+- lidar com recorte vazio;
+- exportar o recorte completo;
+- conferir consistência entre indicadores e tabela;
+- consultar origem e atualização;
+- utilizar filtros pelo teclado;
+- abrir o site em tela pequena;
+- lidar com falha no carregamento dos arquivos.
+
+Identifique requisitos obrigatórios e condicionais.
+A indisponibilidade de um campo opcional precisa gerar
+decisão explícita de escopo, não implementação fictícia.
+
+Produza a especificação funcional, histórias priorizadas,
+regras de negócio, critérios verificáveis e questões pendentes.
+Não implemente código nesta etapa.
+```
+
+## 3. Clarificação — resolver dúvidas antes de planejar
+
+```text
+/speckit-clarify
+
+Revise a constituição e a especificação do observatório.
+Identifique ambiguidades que possam alterar a semântica dos dados,
+a experiência do usuário ou a viabilidade da publicação.
+
+Considere estas decisões de produto já aprovadas:
+
+1. O MVP cobre apenas o Espírito Santo.
+2. A interface é em português do Brasil.
+3. O MVP usa um único snapshot.
+4. Não haverá mapa, chatbot, login nem histórico.
+5. Município terá seleção única, com opção "Todos".
+6. Dados oficiais ausentes não serão substituídos por valores inventados.
+7. A busca e os filtros devem afetar todos os componentes analíticos.
+8. A exportação deve conter todo o recorte, não só a página atual.
+9. Tipos de estabelecimento e atendimento ao SUS são funcionalidades
+   condicionadas à existência de campos oficiais adequados.
+10. A fonte externa não será consultada diretamente pelo navegador
+    durante a navegação.
+11. A atualização inicial será manual.
+12. Uma atualização agendada ficará fora do MVP.
+13. A publicação inicial exige aprovação humana.
+
+Investigue ou registre para investigação técnica:
+
+- Qual recurso oficial será utilizado?
+- Qual é sua licença?
+- Existe uma competência identificável?
+- A granularidade é um registro por estabelecimento ou há múltiplas
+  linhas legítimas por CNES?
+- Como a fonte representa situação cadastral?
+- Como identifica estabelecimentos ativos?
+- Há classificação oficial de tipo?
+- Como representa atendimento ao SUS e valores desconhecidos?
+- Como os códigos municipais do CNES correspondem aos do IBGE?
+- Existem estabelecimentos sem município válido?
+- A fonte permite extrair o ES ou exige download nacional?
+
+Não transforme questões verificáveis na documentação da fonte
+em perguntas desnecessárias ao usuário.
+
+Para questões de produto ainda abertas:
+- faça uma pergunta por vez;
+- apresente uma recomendação e suas consequências;
+- aguarde minha resposta;
+- siga o limite de perguntas do fluxo instalado;
+- registre as decisões na especificação.
+
+A regra de inclusão de estabelecimentos ativos e o tratamento
+de múltiplas linhas por CNES precisam ficar explícitos antes
+da implementação das métricas.
+
+Se uma informação não puder ser verificada:
+- registre a pendência;
+- indique quais funcionalidades ela bloqueia;
+- não assuma uma resposta silenciosamente.
+
+Ao concluir, apresente decisões confirmadas, pendências
+e eventuais ajustes nos critérios de aceitação.
+Não implemente código.
+```
+
+## 4. Plano — arquitetura e escolhas técnicas
+
+```text
+/speckit-plan
+
+Crie o plano técnico do observatório com base na constituição,
+especificação e clarificações aprovadas.
+
+STACK PROPOSTA
+
+Pipeline:
+- Python 3.12.
+- uv para gerenciamento de dependências e lockfile.
+- requests para downloads HTTP, quando adequado ao recurso.
+- pandas para tratamento dos dados.
+- pyarrow para arquivos Parquet.
+- pytest para testes.
+- Ruff para lint e formatação.
+
+Frontend:
+- HTML, CSS e JavaScript.
+- Vite para desenvolvimento e build.
+- Chart.js para gráficos.
+- Vitest para testes da lógica de filtros.
+- Playwright para fluxos principais no navegador.
+- npm com lockfile.
+
+Publicação:
+- GitHub Actions para validação e build.
+- GitHub Pages para hospedagem estática.
+- Publicação inicialmente manual e sujeita à autorização.
+- Sem banco de dados, Airflow ou serviços pagos no MVP.
+
+Antes de fixar dependências, confirme compatibilidade entre versões.
+Não escolha bibliotecas extras sem justificar a necessidade.
+
+ARQUITETURA DOS DADOS
+
+- raw: arquivos originais e manifesto da extração.
+- bronze: leitura estruturada e tipagem inicial.
+- silver: padronização, classificação e integração territorial.
+- gold: conjunto publicável e indicadores necessários à aplicação.
+
+As camadas são arquivos e transformações; não exigem
+um banco de dados ou um serviço separado.
+
+Registrar por execução:
+- identificador da execução;
+- recurso e URL de origem;
+- data e hora da extração;
+- competência, quando disponível;
+- hash do arquivo original;
+- versão do pipeline;
+- contagem de registros por etapa;
+- resultados das validações;
+- registros rejeitados e motivo.
+
+VALIDAÇÃO DA FONTE
+
+Planeje uma investigação inicial para confirmar:
+- acesso efetivo;
+- formato e tamanho;
+- licença;
+- campos;
+- códigos e classificações;
+- granularidade;
+- regra de situação cadastral;
+- integração com municípios do IBGE.
+
+Documente diferenças entre código municipal CNES e IBGE.
+Não faça junção por nome nem remova dígitos sem regra comprovada.
+
+Se a fonte contrariar uma premissa, registre uma decisão
+e solicite revisão da especificação quando necessário.
+
+CONTRATOS
+
+Defina contratos versionados para:
+- estabelecimento padronizado;
+- município;
+- conjunto publicável;
+- metadados da publicação;
+- relatório de qualidade.
+
+Identificadores devem ser strings.
+Campos desconhecidos devem preservar semântica de ausência.
+Defina explicitamente unicidade e nulabilidade.
+
+DADOS PARA O FRONTEND
+
+- Gerar JSON com os estabelecimentos publicáveis.
+- Gerar metadados e relatório de qualidade separados.
+- Não publicar campos desnecessários.
+- Medir o volume antes de definir arquivo único ou particionamento.
+- Usar uma única lógica de seleção para filtros e busca.
+- Derivar indicadores, gráficos, tabela e CSV do mesmo recorte.
+- Preservar identificadores no CSV e tratar caracteres especiais.
+- Tratar conteúdo externo como dados, nunca como HTML confiável.
+- Considerar segurança contra fórmulas em CSV e documentar
+  qualquer transformação aplicada na exportação.
+
+RESILIÊNCIA
+
+- Downloads com timeout, tentativas limitadas e validação de resposta.
+- Escrita em área temporária antes de promover uma versão.
+- Falha crítica impede substituir o conjunto publicável válido.
+- Não publicar parcialmente uma nova execução.
+- Não afirmar recuperação automática da última versão válida
+  sem definir onde ela será armazenada e como será recuperada.
+
+TESTES
+
+- Fixtures pequenas e explicitamente sintéticas nos testes.
+- Testes de schema e regras de transformação.
+- Testes de códigos municipais e integração territorial.
+- Testes de duplicidades conforme a granularidade.
+- Testes de valores ausentes e categorias inesperadas.
+- Testes de conciliação de indicadores.
+- Testes de filtros, busca, paginação e exportação.
+- Testes end-to-end dos fluxos principais.
+- Testes de caminhos da aplicação publicada em subdiretório
+  de repositório no GitHub Pages.
+- Nenhum teste de pull request deve exigir rede externa.
+
+WORKFLOWS
+
+Separe:
+1. CI de pull request: lint, testes com fixtures e build.
+2. Atualização manual dos dados: acesso às fontes, validação
+   e produção dos artefatos.
+3. Publicação: consumo explícito de artefatos aprovados
+   e deploy no GitHub Pages.
+
+Não execute extração nacional completa em todo pull request.
+Não publique automaticamente apenas porque testes com fixtures passaram.
+
+ESTRUTURA PROPOSTA
+
+src/observatorio/
+  ingestion/
+  transformations/
+  quality/
+  publication/
+tests/
+  fixtures/
+web/
+docs/
+  methodology/
+  decisions/
+data/
+  raw/
+  bronze/
+  silver/
+  gold/
+.github/workflows/
+
+Adapte a estrutura se necessário, justificando mudanças.
+
+VERSIONAMENTO
+
+- Versionar código, contratos, documentação, lockfiles e fixtures.
+- Ignorar arquivos brutos e intermediários volumosos.
+- Definir explicitamente se os JSON publicáveis estarão em Git
+  ou em artefatos de workflow.
+- Não depender de arquivos locais ausentes em um clone limpo.
+
+ENTREGÁVEIS DO PLANO
+
+- Plano de arquitetura.
+- Pesquisa das fontes.
+- Modelo e contratos dos dados.
+- Estratégia de qualidade.
+- Estratégia de testes.
+- Fluxo de atualização e publicação.
+- Quickstart com comandos completos.
+- Decisões técnicas e limitações.
+- Riscos e critérios de revisão do escopo.
+
+Não implemente o produto nesta etapa.
+```
+
+## 5. Tarefas — trabalho ordenado e verificável
+
+```text
+/speckit-tasks
+
+Leia a constituição, especificação, clarificações, plano
+e contratos aprovados.
+
+Gere tasks.md com tarefas pequenas, verificáveis e ordenadas
+por dependência.
+
+Cada tarefa deve informar:
+- identificador;
+- objetivo;
+- requisito ou história atendida;
+- arquivos ou diretórios envolvidos;
+- dependências;
+- critério de conclusão;
+- teste ou evidência necessária;
+- possibilidade de execução paralela.
+
+Organize o trabalho nas fases:
+
+FASE 0 — Validação das fontes
+- Confirmar recursos, licença, granularidade e campos.
+- Obter amostra real de maneira controlada.
+- Validar integração dos códigos municipais.
+- Confirmar regra de inclusão dos estabelecimentos.
+- Registrar decisões e eventuais mudanças de escopo.
+
+FASE 1 — Estrutura e contratos
+- Criar estrutura do repositório.
+- Configurar dependências e lockfiles.
+- Configurar lint e testes.
+- Criar contratos.
+- Criar fixtures sintéticas representativas.
+- Definir política de versionamento de dados.
+
+FASE 2 — Pipeline
+- Implementar extração.
+- Implementar manifesto e identificação da execução.
+- Implementar bronze, silver e gold.
+- Implementar validações.
+- Implementar quarentena e relatório de qualidade.
+- Implementar promoção segura dos artefatos.
+
+FASE 3 — Interface
+- Criar layout responsivo.
+- Implementar carregamento e estados de erro.
+- Implementar filtros e busca.
+- Implementar indicadores e gráficos.
+- Implementar tabela, ordenação e paginação.
+- Implementar exportação CSV do recorte completo.
+- Implementar metodologia e qualidade.
+
+FASE 4 — Integração e testes
+- Testar dados, regras e contratos.
+- Testar conciliação entre componentes.
+- Testar fluxos de navegação.
+- Testar ausência de dados e falhas.
+- Testar subdiretório do GitHub Pages.
+- Revisar acessibilidade e tratamento de conteúdo externo.
+
+FASE 5 — Automação e documentação
+- Criar CI sem dependência de fontes externas.
+- Criar atualização manual de dados.
+- Criar workflow de publicação.
+- Documentar execução e limitações.
+- Documentar recuperação de falhas.
+- Preparar README e evidências para portfólio.
+
+FASE 6 — Validação final
+- Executar testes e build.
+- Executar pipeline real se houver acesso autorizado.
+- Inspecionar dados publicáveis.
+- Verificar atribuição e licença.
+- Preparar checklist de publicação.
+- Aguardar autorização antes do deploy público.
+
+REGRAS
+
+- Não marcar tarefas como concluídas na geração da lista.
+- Não criar tarefas vagas como "finalizar tudo".
+- Não permitir implementação de métricas antes de definir granularidade.
+- Frontend pode avançar com fixtures após aprovação dos contratos.
+- Marcar como paralelas apenas tarefas sem conflito de arquivos
+  ou dependência de decisões pendentes.
+- Incluir tarefas de teste junto das funcionalidades correspondentes.
+- Relacionar critérios de aceitação às tarefas que os verificam.
+- Se houver bloqueio no plano, registrar antes de gerar tarefas
+  que dependam de uma premissa não confirmada.
+
+Não implemente código nesta etapa.
+```
+
+## 6. Implementação — executar com limites e evidências
+
+```text
+/speckit-implement
+
+Implemente o projeto seguindo tasks.md e respeitando
+a constituição, especificação, plano e contratos.
+
+ANTES DE COMEÇAR
+
+- Leia todos os artefatos necessários.
+- Verifique a consistência entre requisitos, plano e tarefas.
+- Inspecione o estado atual do repositório.
+- Não sobrescreva alterações existentes sem avaliar sua origem.
+- Liste bloqueios que impeçam a execução correta.
+- Não invente decisões de produto para contornar pendências.
+
+ORDEM DE EXECUÇÃO
+
+- Comece pela primeira tarefa incompleta.
+- Respeite dependências.
+- Valide fontes e granularidade antes de implementar indicadores.
+- Implemente em incrementos pequenos.
+- Execute testes relevantes após cada incremento.
+- Atualize tasks.md somente com trabalho efetivamente concluído.
+
+USO DE SUBAGENTES
+
+Se a integração permitir:
+- use um agente para pipeline e qualidade;
+- use outro para frontend após os contratos estarem definidos;
+- use um revisor para testar aderência à especificação.
+
+Antes de paralelizar:
+- delimite arquivos de atuação;
+- defina contratos compartilhados;
+- evite alterações simultâneas no mesmo arquivo;
+- não permita que o revisor altere requisitos para aprovar o código.
+
+Se subagentes não estiverem disponíveis, execute os mesmos papéis
+sequencialmente e informe essa limitação.
+
+REGRAS DE IMPLEMENTAÇÃO
+
+- Não criar endpoints, campos ou classificações fictícias.
+- Não publicar fixtures como dados oficiais.
+- Não incluir dependências desnecessárias.
+- Não esconder exceções ou remover registros silenciosamente.
+- Não alterar contratos sem registrar a decisão.
+- Não expor dados pessoais ou segredos.
+- Não adicionar funcionalidades fora do MVP.
+- Manter comentários úteis e documentação em português.
+- Usar nomes de código consistentes.
+- Garantir caminhos compatíveis com GitHub Pages em subdiretório.
+
+VALIDAÇÃO
+
+Execute, quando o ambiente permitir:
+- lint e formatação;
+- testes Python;
+- testes JavaScript;
+- testes end-to-end;
+- build de produção;
+- pipeline com dados reais após validar acesso e condições de uso;
+- verificações de qualidade dos artefatos publicáveis.
+
+Para cada comando relevante, informe:
+- o que foi executado;
+- resultado;
+- falhas;
+- limitações do ambiente.
+
+Se não puder executar algo:
+- não declare sucesso;
+- registre a tarefa pendente;
+- forneça o comando para execução posterior.
+
+PERMISSÕES
+
+- Pode criar e editar arquivos locais necessários.
+- Não faça push.
+- Não publique o site.
+- Não configure serviços pagos.
+- Não execute ações destrutivas.
+- Não exponha segredos.
+- Solicite autorização antes de qualquer uma dessas ações.
+
+ENTREGA FINAL
+
+Apresente:
+1. Funcionalidades concluídas.
+2. Tarefas pendentes e bloqueios.
+3. Resumo dos testes executados.
+4. Recursos oficiais efetivamente utilizados.
+5. Regras e limitações dos dados.
+6. Comandos para executar localmente.
+7. Comandos para gerar o build.
+8. Checklist para publicação no GitHub Pages.
+9. Divergências entre especificação e implementação, se existirem.
+
+Não declare o projeto concluído se critérios obrigatórios
+de aceitação permanecerem sem validação.
+```
+
+## Ordem de execução
+
+```text
+constitution
+    ↓
+specify
+    ↓
+clarify → responder às perguntas e aprovar decisões
+    ↓
+plan → conferir fontes, contratos e arquitetura
+    ↓
+tasks → conferir dependências e critérios de conclusão
+    ↓
+implement
+```
+
+Revise cada etapa antes de executar a seguinte. Estes blocos são instruções para produzir os artefatos do projeto; não substituem a investigação das fontes, a validação dos dados ou a execução dos testes.

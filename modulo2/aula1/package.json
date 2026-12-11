@@ -1,0 +1,11 @@
+{
+  "name": "quiz-claude-code",
+  "version": "1.0.0",
+  "description": "Quiz Verdadeiro ou Falso sobre o Claude Code para treinamentos e workshops.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  }
+}

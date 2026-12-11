@@ -1,0 +1,501 @@
+id_venda,data,produto,categoria,regiao,vendedor,quantidade,preco_unitario,total
+99,2025-01-01,Notebook,Eletrônicos,Sul,Elisa,7,3500.0,24500.0
+384,2025-01-01,Teclado,Acessórios,Sul,Carla,7,150.0,1050.0
+31,2025-01-02,Mouse,Acessórios,Centro-Oeste,Elisa,8,80.0,640.0
+493,2025-01-03,Cadeira Gamer,Móveis,Sul,Bruno,3,1100.0,3300.0
+318,2025-01-04,Headset,Acessórios,Nordeste,Carla,1,250.0,250.0
+129,2025-01-04,Monitor,Eletrônicos,Centro-Oeste,Carla,8,1200.0,9600.0
+74,2025-01-05,Mesa,Móveis,Sul,Carla,9,700.0,6300.0
+173,2025-01-08,Mouse,Acessórios,Sul,Bruno,5,80.0,400.0
+469,2025-01-09,Teclado,Acessórios,Centro-Oeste,Carla,8,150.0,1200.0
+274,2025-01-11,Cadeira Gamer,Móveis,Norte,Carla,10,1100.0,11000.0
+1,2025-01-13,Cadeira Gamer,Móveis,Centro-Oeste,Bruno,2,1100.0,2200.0
+413,2025-01-14,Mouse,Acessórios,Nordeste,Diego,2,80.0,160.0
+134,2025-01-14,Headset,Acessórios,Sudeste,Elisa,9,250.0,2250.0
+422,2025-01-14,Mouse,Acessórios,Centro-Oeste,Elisa,8,80.0,640.0
+197,2025-01-14,Headset,Acessórios,Norte,Bruno,5,250.0,1250.0
+407,2025-01-16,Headset,Acessórios,Nordeste,Elisa,3,250.0,750.0
+3,2025-01-17,Headset,Acessórios,Norte,Ana,7,250.0,1750.0
+252,2025-01-18,Mesa,Móveis,Sul,Carla,8,700.0,5600.0
+408,2025-01-18,Cadeira Gamer,Móveis,Nordeste,Ana,8,1100.0,8800.0
+396,2025-01-19,Monitor,Eletrônicos,Nordeste,Carla,5,1200.0,6000.0
+196,2025-01-21,Notebook,Eletrônicos,Sudeste,Carla,10,3500.0,35000.0
+463,2025-01-21,Monitor,Eletrônicos,Norte,Ana,9,1200.0,10800.0
+345,2025-01-21,Headset,Acessórios,Nordeste,Diego,3,250.0,750.0
+84,2025-01-22,Monitor,Eletrônicos,Centro-Oeste,Carla,3,1200.0,3600.0
+149,2025-01-22,Mesa,Móveis,Centro-Oeste,Elisa,10,700.0,7000.0
+362,2025-01-23,Cadeira Gamer,Móveis,Sudeste,Carla,8,1100.0,8800.0
+394,2025-01-23,Teclado,Acessórios,Nordeste,Ana,4,150.0,600.0
+388,2025-01-23,Mesa,Móveis,Sudeste,Carla,8,700.0,5600.0
+10,2025-01-23,Headset,Acessórios,Sudeste,Elisa,5,250.0,1250.0
+13,2025-01-24,Cadeira Gamer,Móveis,Nordeste,Carla,2,1100.0,2200.0
+265,2025-01-24,Notebook,Eletrônicos,Norte,Carla,3,3500.0,10500.0
+317,2025-01-24,Headset,Acessórios,Nordeste,Diego,5,250.0,1250.0
+453,2025-01-25,Headset,Acessórios,Norte,Carla,6,250.0,1500.0
+447,2025-01-26,Mouse,Acessórios,Centro-Oeste,Diego,2,80.0,160.0
+368,2025-01-27,Mouse,Acessórios,Sudeste,Carla,5,80.0,400.0
+174,2025-01-28,Teclado,Acessórios,Sul,Carla,1,150.0,150.0
+207,2025-01-28,Monitor,Eletrônicos,Nordeste,Elisa,7,1200.0,8400.0
+19,2025-01-29,Cadeira Gamer,Móveis,Nordeste,Ana,6,1100.0,6600.0
+235,2025-01-29,Notebook,Eletrônicos,Centro-Oeste,Carla,6,3500.0,21000.0
+61,2025-01-30,Cadeira Gamer,Móveis,Norte,Elisa,6,1100.0,6600.0
+272,2025-02-01,Cadeira Gamer,Móveis,Sudeste,Carla,6,1100.0,6600.0
+127,2025-02-01,Monitor,Eletrônicos,Nordeste,Diego,7,1200.0,8400.0
+393,2025-02-02,Mesa,Móveis,Sudeste,Ana,3,700.0,2100.0
+349,2025-02-03,Mesa,Móveis,Centro-Oeste,Ana,6,700.0,4200.0
+288,2025-02-03,Headset,Acessórios,Nordeste,Carla,3,250.0,750.0
+424,2025-02-03,Headset,Acessórios,Centro-Oeste,Diego,2,250.0,500.0
+386,2025-02-04,Headset,Acessórios,Sul,Elisa,6,250.0,1500.0
+150,2025-02-05,Monitor,Eletrônicos,Sul,Carla,6,1200.0,7200.0
+308,2025-02-05,Cadeira Gamer,Móveis,Nordeste,Ana,7,1100.0,7700.0
+217,2025-02-05,Headset,Acessórios,Centro-Oeste,Diego,3,250.0,750.0
+93,2025-02-05,Teclado,Acessórios,Centro-Oeste,Carla,5,150.0,750.0
+192,2025-02-06,Teclado,Acessórios,Norte,Bruno,3,150.0,450.0
+44,2025-02-06,Mouse,Acessórios,Norte,Bruno,1,80.0,80.0
+322,2025-02-06,Headset,Acessórios,Sudeste,Ana,6,250.0,1500.0
+426,2025-02-07,Mesa,Móveis,Nordeste,Carla,10,700.0,7000.0
+287,2025-02-07,Monitor,Eletrônicos,Norte,Carla,8,1200.0,9600.0
+441,2025-02-07,Teclado,Acessórios,Norte,Bruno,8,150.0,1200.0
+417,2025-02-07,Notebook,Eletrônicos,Sudeste,Bruno,3,3500.0,10500.0
+69,2025-02-07,Monitor,Eletrônicos,Norte,Diego,6,1200.0,7200.0
+82,2025-02-08,Notebook,Eletrônicos,Nordeste,Elisa,2,3500.0,7000.0
+228,2025-02-08,Monitor,Eletrônicos,Sudeste,Carla,3,1200.0,3600.0
+147,2025-02-08,Monitor,Eletrônicos,Sul,Bruno,4,1200.0,4800.0
+406,2025-02-08,Teclado,Acessórios,Sudeste,Carla,1,150.0,150.0
+340,2025-02-09,Teclado,Acessórios,Norte,Elisa,5,150.0,750.0
+411,2025-02-09,Teclado,Acessórios,Sul,Bruno,8,150.0,1200.0
+358,2025-02-09,Mouse,Acessórios,Centro-Oeste,Ana,3,80.0,240.0
+328,2025-02-10,Monitor,Eletrônicos,Sudeste,Carla,9,1200.0,10800.0
+432,2025-02-10,Headset,Acessórios,Centro-Oeste,Bruno,5,250.0,1250.0
+11,2025-02-10,Notebook,Eletrônicos,Sul,Carla,7,3500.0,24500.0
+437,2025-02-11,Mesa,Móveis,Norte,Elisa,1,700.0,700.0
+124,2025-02-11,Teclado,Acessórios,Nordeste,Bruno,9,150.0,1350.0
+135,2025-02-12,Headset,Acessórios,Sudeste,Bruno,1,250.0,250.0
+296,2025-02-13,Notebook,Eletrônicos,Norte,Diego,2,3500.0,7000.0
+37,2025-02-13,Headset,Acessórios,Sudeste,Ana,2,250.0,500.0
+418,2025-02-14,Cadeira Gamer,Móveis,Centro-Oeste,Carla,8,1100.0,8800.0
+253,2025-02-16,Cadeira Gamer,Móveis,Centro-Oeste,Carla,3,1100.0,3300.0
+201,2025-02-16,Monitor,Eletrônicos,Sudeste,Carla,8,1200.0,9600.0
+355,2025-02-17,Cadeira Gamer,Móveis,Sudeste,Elisa,9,1100.0,9900.0
+164,2025-02-17,Mesa,Móveis,Centro-Oeste,Bruno,1,700.0,700.0
+55,2025-02-17,Mesa,Móveis,Nordeste,Bruno,1,700.0,700.0
+434,2025-02-17,Headset,Acessórios,Sul,Bruno,9,250.0,2250.0
+9,2025-02-19,Notebook,Eletrônicos,Centro-Oeste,Carla,7,3500.0,24500.0
+266,2025-02-19,Monitor,Eletrônicos,Nordeste,Elisa,2,1200.0,2400.0
+291,2025-02-20,Headset,Acessórios,Norte,Elisa,7,250.0,1750.0
+54,2025-02-20,Monitor,Eletrônicos,Norte,Elisa,9,1200.0,10800.0
+271,2025-02-20,Mouse,Acessórios,Centro-Oeste,Elisa,6,80.0,480.0
+14,2025-02-21,Notebook,Eletrônicos,Sudeste,Carla,4,3500.0,14000.0
+70,2025-02-21,Headset,Acessórios,Norte,Elisa,10,250.0,2500.0
+344,2025-02-22,Notebook,Eletrônicos,Centro-Oeste,Ana,8,3500.0,28000.0
+402,2025-02-22,Teclado,Acessórios,Norte,Carla,6,150.0,900.0
+2,2025-02-22,Mouse,Acessórios,Sul,Ana,3,80.0,240.0
+445,2025-02-24,Headset,Acessórios,Centro-Oeste,Bruno,9,250.0,2250.0
+115,2025-02-24,Mouse,Acessórios,Sudeste,Bruno,1,80.0,80.0
+96,2025-02-25,Teclado,Acessórios,Sul,Diego,1,150.0,150.0
+51,2025-02-25,Monitor,Eletrônicos,Nordeste,Bruno,6,1200.0,7200.0
+455,2025-02-25,Headset,Acessórios,Sudeste,Bruno,1,250.0,250.0
+279,2025-02-26,Teclado,Acessórios,Norte,Bruno,3,150.0,450.0
+30,2025-02-27,Mesa,Móveis,Centro-Oeste,Diego,6,700.0,4200.0
+257,2025-02-28,Cadeira Gamer,Móveis,Sudeste,Ana,6,1100.0,6600.0
+178,2025-02-28,Teclado,Acessórios,Norte,Diego,8,150.0,1200.0
+315,2025-02-28,Mouse,Acessórios,Centro-Oeste,Diego,9,80.0,720.0
+460,2025-03-02,Cadeira Gamer,Móveis,Nordeste,Ana,10,1100.0,11000.0
+210,2025-03-04,Monitor,Eletrônicos,Norte,Elisa,8,1200.0,9600.0
+421,2025-03-04,Headset,Acessórios,Nordeste,Bruno,4,250.0,1000.0
+38,2025-03-06,Mesa,Móveis,Nordeste,Diego,9,700.0,6300.0
+297,2025-03-08,Notebook,Eletrônicos,Sul,Ana,6,3500.0,21000.0
+360,2025-03-09,Mesa,Móveis,Sul,Diego,10,700.0,7000.0
+75,2025-03-10,Cadeira Gamer,Móveis,Centro-Oeste,Ana,2,1100.0,2200.0
+22,2025-03-15,Monitor,Eletrônicos,Centro-Oeste,Bruno,8,1200.0,9600.0
+443,2025-03-15,Teclado,Acessórios,Centro-Oeste,Carla,10,150.0,1500.0
+332,2025-03-16,Mouse,Acessórios,Centro-Oeste,Bruno,2,80.0,160.0
+278,2025-03-16,Notebook,Eletrônicos,Nordeste,Elisa,5,3500.0,17500.0
+486,2025-03-16,Monitor,Eletrônicos,Centro-Oeste,Ana,6,1200.0,7200.0
+236,2025-03-16,Teclado,Acessórios,Nordeste,Elisa,7,150.0,1050.0
+474,2025-03-17,Mesa,Móveis,Nordeste,Ana,7,700.0,4900.0
+476,2025-03-19,Teclado,Acessórios,Sudeste,Bruno,7,150.0,1050.0
+336,2025-03-19,Mesa,Móveis,Sudeste,Ana,6,700.0,4200.0
+333,2025-03-20,Mouse,Acessórios,Norte,Bruno,10,80.0,800.0
+435,2025-03-20,Headset,Acessórios,Nordeste,Elisa,10,250.0,2500.0
+410,2025-03-20,Notebook,Eletrônicos,Sudeste,Carla,10,3500.0,35000.0
+26,2025-03-20,Mesa,Móveis,Nordeste,Diego,2,700.0,1400.0
+76,2025-03-21,Notebook,Eletrônicos,Centro-Oeste,Carla,9,3500.0,31500.0
+268,2025-03-21,Monitor,Eletrônicos,Sudeste,Ana,10,1200.0,12000.0
+59,2025-03-21,Cadeira Gamer,Móveis,Nordeste,Carla,8,1100.0,8800.0
+187,2025-03-22,Headset,Acessórios,Norte,Diego,2,250.0,500.0
+310,2025-03-22,Monitor,Eletrônicos,Centro-Oeste,Carla,6,1200.0,7200.0
+312,2025-03-22,Notebook,Eletrônicos,Sul,Ana,3,3500.0,10500.0
+186,2025-03-22,Cadeira Gamer,Móveis,Nordeste,Bruno,2,1100.0,2200.0
+367,2025-03-24,Headset,Acessórios,Nordeste,Elisa,7,250.0,1750.0
+370,2025-03-24,Teclado,Acessórios,Centro-Oeste,Diego,2,150.0,300.0
+466,2025-03-25,Headset,Acessórios,Sudeste,Elisa,6,250.0,1500.0
+145,2025-03-25,Headset,Acessórios,Centro-Oeste,Ana,2,250.0,500.0
+15,2025-03-25,Monitor,Eletrônicos,Centro-Oeste,Carla,6,1200.0,7200.0
+133,2025-03-26,Teclado,Acessórios,Sudeste,Bruno,7,150.0,1050.0
+404,2025-03-27,Cadeira Gamer,Móveis,Sudeste,Carla,7,1100.0,7700.0
+473,2025-03-29,Headset,Acessórios,Sul,Elisa,8,250.0,2000.0
+199,2025-03-31,Headset,Acessórios,Sudeste,Elisa,1,250.0,250.0
+254,2025-03-31,Cadeira Gamer,Móveis,Nordeste,Bruno,7,1100.0,7700.0
+497,2025-04-01,Mouse,Acessórios,Norte,Diego,7,80.0,560.0
+88,2025-04-02,Monitor,Eletrônicos,Centro-Oeste,Diego,1,1200.0,1200.0
+361,2025-04-03,Mouse,Acessórios,Sul,Bruno,3,80.0,240.0
+307,2025-04-03,Teclado,Acessórios,Nordeste,Elisa,1,150.0,150.0
+136,2025-04-04,Mesa,Móveis,Norte,Carla,8,700.0,5600.0
+399,2025-04-06,Monitor,Eletrônicos,Sudeste,Diego,6,1200.0,7200.0
+498,2025-04-06,Mesa,Móveis,Centro-Oeste,Ana,8,700.0,5600.0
+63,2025-04-06,Headset,Acessórios,Norte,Elisa,2,250.0,500.0
+222,2025-04-07,Monitor,Eletrônicos,Nordeste,Elisa,6,1200.0,7200.0
+161,2025-04-08,Notebook,Eletrônicos,Norte,Bruno,9,3500.0,31500.0
+475,2025-04-08,Headset,Acessórios,Norte,Diego,2,250.0,500.0
+170,2025-04-09,Mesa,Móveis,Nordeste,Diego,3,700.0,2100.0
+365,2025-04-10,Teclado,Acessórios,Centro-Oeste,Elisa,8,150.0,1200.0
+244,2025-04-12,Mesa,Móveis,Sudeste,Diego,5,700.0,3500.0
+462,2025-04-12,Mesa,Móveis,Sul,Elisa,3,700.0,2100.0
+185,2025-04-17,Cadeira Gamer,Móveis,Nordeste,Carla,2,1100.0,2200.0
+276,2025-04-17,Mesa,Móveis,Sul,Bruno,9,700.0,6300.0
+137,2025-04-19,Monitor,Eletrônicos,Sudeste,Carla,6,1200.0,7200.0
+301,2025-04-19,Headset,Acessórios,Nordeste,Diego,9,250.0,2250.0
+488,2025-04-20,Cadeira Gamer,Móveis,Nordeste,Elisa,8,1100.0,8800.0
+309,2025-04-21,Notebook,Eletrônicos,Sudeste,Diego,9,3500.0,31500.0
+8,2025-04-21,Teclado,Acessórios,Centro-Oeste,Ana,3,150.0,450.0
+270,2025-04-22,Notebook,Eletrônicos,Sudeste,Diego,6,3500.0,21000.0
+131,2025-04-23,Mesa,Móveis,Sudeste,Bruno,10,700.0,7000.0
+329,2025-04-24,Cadeira Gamer,Móveis,Centro-Oeste,Bruno,6,1100.0,6600.0
+140,2025-04-25,Notebook,Eletrônicos,Norte,Ana,6,3500.0,21000.0
+42,2025-04-26,Notebook,Eletrônicos,Norte,Carla,4,3500.0,14000.0
+111,2025-04-26,Cadeira Gamer,Móveis,Nordeste,Bruno,5,1100.0,5500.0
+182,2025-04-26,Mesa,Móveis,Sul,Diego,10,700.0,7000.0
+491,2025-04-26,Notebook,Eletrônicos,Nordeste,Ana,9,3500.0,31500.0
+496,2025-04-29,Cadeira Gamer,Móveis,Sul,Ana,10,1100.0,11000.0
+364,2025-04-30,Mesa,Móveis,Sul,Bruno,8,700.0,5600.0
+123,2025-05-01,Cadeira Gamer,Móveis,Centro-Oeste,Carla,5,1100.0,5500.0
+280,2025-05-02,Notebook,Eletrônicos,Sul,Carla,6,3500.0,21000.0
+380,2025-05-02,Mesa,Móveis,Centro-Oeste,Ana,5,700.0,3500.0
+87,2025-05-02,Headset,Acessórios,Nordeste,Bruno,3,250.0,750.0
+142,2025-05-03,Headset,Acessórios,Nordeste,Diego,3,250.0,750.0
+36,2025-05-03,Teclado,Acessórios,Norte,Bruno,5,150.0,750.0
+327,2025-05-05,Monitor,Eletrônicos,Sudeste,Elisa,2,1200.0,2400.0
+112,2025-05-06,Notebook,Eletrônicos,Sudeste,Elisa,1,3500.0,3500.0
+141,2025-05-07,Mesa,Móveis,Nordeste,Ana,1,700.0,700.0
+121,2025-05-07,Monitor,Eletrônicos,Centro-Oeste,Elisa,5,1200.0,6000.0
+168,2025-05-09,Teclado,Acessórios,Nordeste,Ana,5,150.0,750.0
+78,2025-05-09,Headset,Acessórios,Norte,Ana,8,250.0,2000.0
+28,2025-05-09,Monitor,Eletrônicos,Sul,Ana,9,1200.0,10800.0
+205,2025-05-10,Notebook,Eletrônicos,Centro-Oeste,Ana,6,3500.0,21000.0
+319,2025-05-11,Mouse,Acessórios,Centro-Oeste,Carla,3,80.0,240.0
+378,2025-05-12,Notebook,Eletrônicos,Nordeste,Bruno,1,3500.0,3500.0
+256,2025-05-12,Teclado,Acessórios,Sudeste,Carla,3,150.0,450.0
+95,2025-05-14,Notebook,Eletrônicos,Nordeste,Elisa,2,3500.0,7000.0
+67,2025-05-14,Headset,Acessórios,Nordeste,Carla,6,250.0,1500.0
+39,2025-05-16,Headset,Acessórios,Sul,Elisa,3,250.0,750.0
+71,2025-05-16,Mouse,Acessórios,Nordeste,Carla,9,80.0,720.0
+281,2025-05-16,Notebook,Eletrônicos,Norte,Bruno,3,3500.0,10500.0
+190,2025-05-16,Notebook,Eletrônicos,Sul,Bruno,4,3500.0,14000.0
+400,2025-05-17,Teclado,Acessórios,Norte,Diego,9,150.0,1350.0
+89,2025-05-17,Mesa,Móveis,Nordeste,Ana,4,700.0,2800.0
+446,2025-05-17,Monitor,Eletrônicos,Sudeste,Bruno,2,1200.0,2400.0
+218,2025-05-17,Teclado,Acessórios,Norte,Carla,9,150.0,1350.0
+155,2025-05-18,Mesa,Móveis,Centro-Oeste,Bruno,10,700.0,7000.0
+18,2025-05-19,Monitor,Eletrônicos,Sul,Bruno,7,1200.0,8400.0
+313,2025-05-20,Cadeira Gamer,Móveis,Sudeste,Diego,2,1100.0,2200.0
+122,2025-05-21,Monitor,Eletrônicos,Sudeste,Ana,4,1200.0,4800.0
+433,2025-05-21,Cadeira Gamer,Móveis,Nordeste,Carla,9,1100.0,9900.0
+247,2025-05-21,Mesa,Móveis,Norte,Elisa,7,700.0,4900.0
+79,2025-05-22,Cadeira Gamer,Móveis,Norte,Ana,7,1100.0,7700.0
+138,2025-05-23,Teclado,Acessórios,Sudeste,Carla,7,150.0,1050.0
+156,2025-05-23,Mesa,Móveis,Sudeste,Bruno,2,700.0,1400.0
+200,2025-05-23,Cadeira Gamer,Móveis,Nordeste,Elisa,8,1100.0,8800.0
+366,2025-05-25,Monitor,Eletrônicos,Sudeste,Elisa,8,1200.0,9600.0
+347,2025-05-25,Teclado,Acessórios,Sudeste,Diego,6,150.0,900.0
+350,2025-05-26,Headset,Acessórios,Centro-Oeste,Elisa,7,250.0,1750.0
+376,2025-05-27,Mouse,Acessórios,Sudeste,Bruno,1,80.0,80.0
+58,2025-05-27,Teclado,Acessórios,Sudeste,Elisa,8,150.0,1200.0
+458,2025-05-28,Teclado,Acessórios,Norte,Diego,9,150.0,1350.0
+290,2025-05-31,Headset,Acessórios,Sudeste,Elisa,9,250.0,2250.0
+172,2025-06-01,Notebook,Eletrônicos,Nordeste,Carla,4,3500.0,14000.0
+183,2025-06-02,Monitor,Eletrônicos,Sul,Diego,8,1200.0,9600.0
+105,2025-06-04,Headset,Acessórios,Sudeste,Elisa,10,250.0,2500.0
+285,2025-06-04,Notebook,Eletrônicos,Sudeste,Ana,9,3500.0,31500.0
+106,2025-06-05,Mesa,Móveis,Centro-Oeste,Bruno,1,700.0,700.0
+180,2025-06-05,Mouse,Acessórios,Norte,Bruno,10,80.0,800.0
+403,2025-06-06,Cadeira Gamer,Móveis,Sudeste,Elisa,5,1100.0,5500.0
+165,2025-06-06,Monitor,Eletrônicos,Sul,Carla,4,1200.0,4800.0
+146,2025-06-09,Headset,Acessórios,Sul,Diego,1,250.0,250.0
+300,2025-06-09,Teclado,Acessórios,Centro-Oeste,Ana,10,150.0,1500.0
+294,2025-06-10,Cadeira Gamer,Móveis,Sudeste,Carla,2,1100.0,2200.0
+21,2025-06-11,Mouse,Acessórios,Nordeste,Diego,10,80.0,800.0
+169,2025-06-11,Cadeira Gamer,Móveis,Norte,Elisa,4,1100.0,4400.0
+202,2025-06-14,Monitor,Eletrônicos,Norte,Bruno,6,1200.0,7200.0
+431,2025-06-15,Mouse,Acessórios,Nordeste,Carla,3,80.0,240.0
+277,2025-06-18,Mesa,Móveis,Nordeste,Elisa,4,700.0,2800.0
+492,2025-06-19,Notebook,Eletrônicos,Sudeste,Ana,7,3500.0,24500.0
+226,2025-06-19,Headset,Acessórios,Norte,Diego,10,250.0,2500.0
+167,2025-06-19,Cadeira Gamer,Móveis,Centro-Oeste,Diego,9,1100.0,9900.0
+45,2025-06-19,Notebook,Eletrônicos,Norte,Elisa,1,3500.0,3500.0
+351,2025-06-20,Mesa,Móveis,Norte,Elisa,3,700.0,2100.0
+110,2025-06-21,Headset,Acessórios,Norte,Bruno,10,250.0,2500.0
+436,2025-06-22,Cadeira Gamer,Móveis,Sul,Ana,10,1100.0,11000.0
+461,2025-06-23,Monitor,Eletrônicos,Sul,Carla,6,1200.0,7200.0
+177,2025-06-24,Monitor,Eletrônicos,Nordeste,Ana,8,1200.0,9600.0
+77,2025-06-25,Headset,Acessórios,Nordeste,Carla,4,250.0,1000.0
+487,2025-06-27,Teclado,Acessórios,Sudeste,Carla,2,150.0,300.0
+331,2025-06-28,Headset,Acessórios,Centro-Oeste,Bruno,4,250.0,1000.0
+484,2025-06-28,Teclado,Acessórios,Sul,Carla,8,150.0,1200.0
+372,2025-06-28,Mesa,Móveis,Norte,Diego,8,700.0,5600.0
+91,2025-06-29,Mesa,Móveis,Centro-Oeste,Bruno,8,700.0,5600.0
+352,2025-06-29,Cadeira Gamer,Móveis,Centro-Oeste,Diego,3,1100.0,3300.0
+302,2025-06-29,Mouse,Acessórios,Sul,Carla,2,80.0,160.0
+338,2025-06-30,Headset,Acessórios,Sul,Ana,1,250.0,250.0
+405,2025-06-30,Monitor,Eletrônicos,Sul,Diego,1,1200.0,1200.0
+159,2025-07-01,Monitor,Eletrônicos,Centro-Oeste,Carla,4,1200.0,4800.0
+49,2025-07-01,Notebook,Eletrônicos,Sudeste,Diego,7,3500.0,24500.0
+86,2025-07-01,Cadeira Gamer,Móveis,Sul,Diego,2,1100.0,2200.0
+389,2025-07-02,Teclado,Acessórios,Norte,Carla,1,150.0,150.0
+85,2025-07-03,Mesa,Móveis,Nordeste,Bruno,1,700.0,700.0
+283,2025-07-05,Monitor,Eletrônicos,Sul,Elisa,8,1200.0,9600.0
+356,2025-07-05,Teclado,Acessórios,Centro-Oeste,Bruno,1,150.0,150.0
+409,2025-07-05,Mouse,Acessórios,Sudeste,Elisa,6,80.0,480.0
+12,2025-07-05,Mesa,Móveis,Sul,Bruno,10,700.0,7000.0
+100,2025-07-06,Cadeira Gamer,Móveis,Sudeste,Ana,4,1100.0,4400.0
+255,2025-07-07,Mesa,Móveis,Sul,Elisa,9,700.0,6300.0
+144,2025-07-08,Cadeira Gamer,Móveis,Nordeste,Elisa,5,1100.0,5500.0
+72,2025-07-09,Notebook,Eletrônicos,Centro-Oeste,Bruno,4,3500.0,14000.0
+374,2025-07-11,Monitor,Eletrônicos,Nordeste,Ana,2,1200.0,2400.0
+295,2025-07-11,Cadeira Gamer,Móveis,Nordeste,Diego,5,1100.0,5500.0
+57,2025-07-14,Notebook,Eletrônicos,Norte,Diego,3,3500.0,10500.0
+245,2025-07-15,Notebook,Eletrônicos,Sul,Carla,4,3500.0,14000.0
+216,2025-07-16,Headset,Acessórios,Nordeste,Elisa,3,250.0,750.0
+341,2025-07-16,Headset,Acessórios,Sudeste,Elisa,9,250.0,2250.0
+27,2025-07-17,Headset,Acessórios,Sudeste,Elisa,2,250.0,500.0
+259,2025-07-22,Teclado,Acessórios,Norte,Carla,2,150.0,300.0
+68,2025-07-22,Mouse,Acessórios,Nordeste,Carla,5,80.0,400.0
+412,2025-07-23,Headset,Acessórios,Centro-Oeste,Carla,6,250.0,1500.0
+94,2025-07-24,Cadeira Gamer,Móveis,Sul,Carla,9,1100.0,9900.0
+444,2025-07-24,Cadeira Gamer,Móveis,Nordeste,Carla,6,1100.0,6600.0
+24,2025-07-24,Monitor,Eletrônicos,Centro-Oeste,Bruno,10,1200.0,12000.0
+286,2025-07-25,Notebook,Eletrônicos,Sudeste,Ana,8,3500.0,28000.0
+20,2025-07-25,Mesa,Móveis,Centro-Oeste,Ana,6,700.0,4200.0
+456,2025-07-26,Teclado,Acessórios,Centro-Oeste,Ana,6,150.0,900.0
+64,2025-07-26,Notebook,Eletrônicos,Norte,Elisa,4,3500.0,14000.0
+325,2025-07-27,Teclado,Acessórios,Norte,Carla,2,150.0,300.0
+126,2025-07-28,Notebook,Eletrônicos,Centro-Oeste,Elisa,7,3500.0,24500.0
+48,2025-07-28,Mouse,Acessórios,Nordeste,Ana,8,80.0,640.0
+223,2025-07-30,Monitor,Eletrônicos,Norte,Carla,4,1200.0,4800.0
+385,2025-08-02,Mouse,Acessórios,Nordeste,Ana,10,80.0,800.0
+470,2025-08-02,Cadeira Gamer,Móveis,Sul,Carla,2,1100.0,2200.0
+181,2025-08-02,Notebook,Eletrônicos,Sul,Elisa,9,3500.0,31500.0
+448,2025-08-03,Mesa,Móveis,Nordeste,Bruno,10,700.0,7000.0
+381,2025-08-03,Notebook,Eletrônicos,Sul,Diego,4,3500.0,14000.0
+130,2025-08-03,Mesa,Móveis,Sul,Elisa,7,700.0,4900.0
+104,2025-08-04,Mouse,Acessórios,Sudeste,Bruno,4,80.0,320.0
+292,2025-08-09,Cadeira Gamer,Móveis,Sudeste,Bruno,4,1100.0,4400.0
+429,2025-08-10,Mesa,Móveis,Sul,Ana,3,700.0,2100.0
+233,2025-08-11,Cadeira Gamer,Móveis,Norte,Ana,2,1100.0,2200.0
+398,2025-08-12,Notebook,Eletrônicos,Sudeste,Diego,6,3500.0,21000.0
+371,2025-08-12,Headset,Acessórios,Norte,Bruno,3,250.0,750.0
+97,2025-08-12,Teclado,Acessórios,Sul,Elisa,6,150.0,900.0
+41,2025-08-13,Monitor,Eletrônicos,Sul,Diego,6,1200.0,7200.0
+242,2025-08-15,Mouse,Acessórios,Centro-Oeste,Elisa,2,80.0,160.0
+314,2025-08-15,Monitor,Eletrônicos,Sudeste,Carla,10,1200.0,12000.0
+363,2025-08-16,Cadeira Gamer,Móveis,Sul,Carla,4,1100.0,4400.0
+120,2025-08-17,Mesa,Móveis,Nordeste,Diego,9,700.0,6300.0
+220,2025-08-17,Mesa,Móveis,Sul,Diego,3,700.0,2100.0
+52,2025-08-18,Mouse,Acessórios,Nordeste,Diego,9,80.0,720.0
+377,2025-08-18,Mesa,Móveis,Sul,Ana,8,700.0,5600.0
+427,2025-08-19,Cadeira Gamer,Móveis,Sudeste,Elisa,2,1100.0,2200.0
+342,2025-08-19,Headset,Acessórios,Sul,Bruno,1,250.0,250.0
+339,2025-08-20,Teclado,Acessórios,Norte,Ana,8,150.0,1200.0
+500,2025-08-21,Teclado,Acessórios,Sul,Elisa,5,150.0,750.0
+273,2025-08-21,Mouse,Acessórios,Norte,Bruno,2,80.0,160.0
+267,2025-08-21,Mouse,Acessórios,Centro-Oeste,Elisa,7,80.0,560.0
+260,2025-08-21,Headset,Acessórios,Centro-Oeste,Carla,2,250.0,500.0
+293,2025-08-21,Monitor,Eletrônicos,Sudeste,Diego,6,1200.0,7200.0
+227,2025-08-22,Notebook,Eletrônicos,Norte,Bruno,9,3500.0,31500.0
+113,2025-08-22,Mesa,Móveis,Sudeste,Elisa,2,700.0,1400.0
+117,2025-08-22,Mouse,Acessórios,Nordeste,Diego,2,80.0,160.0
+452,2025-08-23,Monitor,Eletrônicos,Nordeste,Bruno,9,1200.0,10800.0
+326,2025-08-24,Mouse,Acessórios,Centro-Oeste,Ana,10,80.0,800.0
+323,2025-08-24,Monitor,Eletrônicos,Norte,Carla,1,1200.0,1200.0
+53,2025-08-25,Mouse,Acessórios,Nordeste,Ana,5,80.0,400.0
+213,2025-08-25,Mouse,Acessórios,Norte,Bruno,2,80.0,160.0
+334,2025-08-26,Mesa,Móveis,Sul,Elisa,8,700.0,5600.0
+116,2025-08-26,Mouse,Acessórios,Norte,Elisa,9,80.0,720.0
+241,2025-08-27,Teclado,Acessórios,Centro-Oeste,Elisa,1,150.0,150.0
+423,2025-08-28,Headset,Acessórios,Sul,Bruno,6,250.0,1500.0
+194,2025-08-28,Monitor,Eletrônicos,Centro-Oeste,Diego,2,1200.0,2400.0
+139,2025-08-29,Mesa,Móveis,Norte,Elisa,2,700.0,1400.0
+90,2025-08-29,Monitor,Eletrônicos,Nordeste,Bruno,1,1200.0,1200.0
+188,2025-08-29,Monitor,Eletrônicos,Centro-Oeste,Ana,10,1200.0,12000.0
+262,2025-08-30,Cadeira Gamer,Móveis,Norte,Elisa,4,1100.0,4400.0
+215,2025-08-30,Mesa,Móveis,Nordeste,Diego,8,700.0,5600.0
+464,2025-08-31,Mouse,Acessórios,Sul,Diego,6,80.0,480.0
+343,2025-09-01,Teclado,Acessórios,Sul,Bruno,10,150.0,1500.0
+494,2025-09-02,Monitor,Eletrônicos,Nordeste,Carla,8,1200.0,9600.0
+56,2025-09-04,Monitor,Eletrônicos,Nordeste,Diego,8,1200.0,9600.0
+154,2025-09-05,Mesa,Móveis,Sudeste,Diego,9,700.0,6300.0
+442,2025-09-05,Monitor,Eletrônicos,Sudeste,Bruno,7,1200.0,8400.0
+440,2025-09-05,Cadeira Gamer,Móveis,Nordeste,Diego,5,1100.0,5500.0
+132,2025-09-06,Teclado,Acessórios,Norte,Diego,7,150.0,1050.0
+357,2025-09-06,Mouse,Acessórios,Nordeste,Bruno,6,80.0,480.0
+162,2025-09-08,Cadeira Gamer,Móveis,Sul,Bruno,7,1100.0,7700.0
+151,2025-09-08,Notebook,Eletrônicos,Norte,Diego,7,3500.0,24500.0
+35,2025-09-08,Headset,Acessórios,Norte,Ana,6,250.0,1500.0
+25,2025-09-10,Mouse,Acessórios,Norte,Ana,9,80.0,720.0
+114,2025-09-11,Mouse,Acessórios,Sudeste,Bruno,7,80.0,560.0
+225,2025-09-11,Cadeira Gamer,Móveis,Norte,Bruno,3,1100.0,3300.0
+158,2025-09-11,Teclado,Acessórios,Centro-Oeste,Bruno,1,150.0,150.0
+451,2025-09-12,Monitor,Eletrônicos,Norte,Ana,5,1200.0,6000.0
+320,2025-09-12,Notebook,Eletrônicos,Sudeste,Bruno,1,3500.0,3500.0
+239,2025-09-12,Cadeira Gamer,Móveis,Sul,Bruno,4,1100.0,4400.0
+439,2025-09-12,Cadeira Gamer,Móveis,Sul,Carla,1,1100.0,1100.0
+382,2025-09-13,Notebook,Eletrônicos,Sul,Elisa,2,3500.0,7000.0
+208,2025-09-13,Teclado,Acessórios,Sudeste,Ana,10,150.0,1500.0
+450,2025-09-13,Mesa,Móveis,Sul,Diego,3,700.0,2100.0
+373,2025-09-15,Notebook,Eletrônicos,Centro-Oeste,Bruno,7,3500.0,24500.0
+284,2025-09-15,Notebook,Eletrônicos,Nordeste,Elisa,8,3500.0,28000.0
+4,2025-09-16,Mouse,Acessórios,Sul,Ana,4,80.0,320.0
+32,2025-09-17,Mesa,Móveis,Norte,Carla,3,700.0,2100.0
+102,2025-09-17,Cadeira Gamer,Móveis,Centro-Oeste,Diego,5,1100.0,5500.0
+214,2025-09-18,Monitor,Eletrônicos,Centro-Oeste,Diego,5,1200.0,6000.0
+206,2025-09-21,Mesa,Móveis,Norte,Elisa,7,700.0,4900.0
+395,2025-09-21,Teclado,Acessórios,Sudeste,Elisa,5,150.0,750.0
+465,2025-09-21,Mouse,Acessórios,Nordeste,Carla,10,80.0,800.0
+430,2025-09-23,Mesa,Móveis,Nordeste,Carla,2,700.0,1400.0
+478,2025-09-23,Cadeira Gamer,Móveis,Nordeste,Elisa,3,1100.0,3300.0
+346,2025-09-25,Monitor,Eletrônicos,Sul,Bruno,9,1200.0,10800.0
+171,2025-09-26,Teclado,Acessórios,Sul,Carla,10,150.0,1500.0
+425,2025-09-27,Cadeira Gamer,Móveis,Sudeste,Diego,8,1100.0,8800.0
+282,2025-09-27,Cadeira Gamer,Móveis,Norte,Ana,7,1100.0,7700.0
+479,2025-09-27,Teclado,Acessórios,Sudeste,Carla,8,150.0,1200.0
+359,2025-09-27,Headset,Acessórios,Norte,Carla,9,250.0,2250.0
+379,2025-09-28,Headset,Acessórios,Sudeste,Ana,10,250.0,2500.0
+166,2025-09-29,Monitor,Eletrônicos,Centro-Oeste,Diego,9,1200.0,10800.0
+62,2025-09-29,Monitor,Eletrônicos,Nordeste,Ana,9,1200.0,10800.0
+480,2025-09-30,Mouse,Acessórios,Centro-Oeste,Elisa,8,80.0,640.0
+321,2025-09-30,Mouse,Acessórios,Nordeste,Elisa,7,80.0,560.0
+468,2025-09-30,Mesa,Móveis,Sudeste,Elisa,9,700.0,6300.0
+17,2025-10-01,Cadeira Gamer,Móveis,Nordeste,Bruno,3,1100.0,3300.0
+23,2025-10-03,Mouse,Acessórios,Centro-Oeste,Elisa,9,80.0,720.0
+40,2025-10-04,Monitor,Eletrônicos,Nordeste,Carla,4,1200.0,4800.0
+34,2025-10-04,Teclado,Acessórios,Sul,Ana,3,150.0,450.0
+195,2025-10-04,Teclado,Acessórios,Sudeste,Diego,9,150.0,1350.0
+231,2025-10-05,Teclado,Acessórios,Norte,Elisa,8,150.0,1200.0
+191,2025-10-06,Monitor,Eletrônicos,Nordeste,Bruno,2,1200.0,2400.0
+391,2025-10-07,Notebook,Eletrônicos,Centro-Oeste,Bruno,6,3500.0,21000.0
+289,2025-10-08,Headset,Acessórios,Centro-Oeste,Diego,10,250.0,2500.0
+419,2025-10-09,Cadeira Gamer,Móveis,Sul,Carla,2,1100.0,2200.0
+459,2025-10-09,Headset,Acessórios,Centro-Oeste,Elisa,8,250.0,2000.0
+209,2025-10-09,Mouse,Acessórios,Nordeste,Carla,5,80.0,400.0
+204,2025-10-09,Cadeira Gamer,Móveis,Norte,Diego,7,1100.0,7700.0
+428,2025-10-10,Teclado,Acessórios,Sul,Bruno,3,150.0,450.0
+221,2025-10-10,Teclado,Acessórios,Sul,Diego,6,150.0,900.0
+212,2025-10-10,Headset,Acessórios,Sudeste,Ana,1,250.0,250.0
+81,2025-10-10,Cadeira Gamer,Móveis,Sudeste,Elisa,8,1100.0,8800.0
+387,2025-10-11,Headset,Acessórios,Norte,Diego,9,250.0,2250.0
+43,2025-10-11,Notebook,Eletrônicos,Nordeste,Elisa,10,3500.0,35000.0
+482,2025-10-13,Mouse,Acessórios,Centro-Oeste,Bruno,5,80.0,400.0
+118,2025-10-14,Cadeira Gamer,Móveis,Sul,Carla,9,1100.0,9900.0
+414,2025-10-15,Headset,Acessórios,Norte,Carla,7,250.0,1750.0
+298,2025-10-15,Headset,Acessórios,Centro-Oeste,Ana,9,250.0,2250.0
+143,2025-10-16,Cadeira Gamer,Móveis,Nordeste,Diego,2,1100.0,2200.0
+275,2025-10-17,Mouse,Acessórios,Nordeste,Ana,3,80.0,240.0
+499,2025-10-18,Notebook,Eletrônicos,Sul,Ana,5,3500.0,17500.0
+311,2025-10-18,Cadeira Gamer,Móveis,Sul,Ana,6,1100.0,6600.0
+457,2025-10-19,Monitor,Eletrônicos,Sul,Bruno,1,1200.0,1200.0
+157,2025-10-19,Mesa,Móveis,Sul,Diego,8,700.0,5600.0
+47,2025-10-20,Headset,Acessórios,Sul,Diego,3,250.0,750.0
+438,2025-10-20,Teclado,Acessórios,Sudeste,Elisa,4,150.0,600.0
+485,2025-10-21,Teclado,Acessórios,Sul,Diego,2,150.0,300.0
+324,2025-10-21,Headset,Acessórios,Sudeste,Diego,7,250.0,1750.0
+303,2025-10-21,Notebook,Eletrônicos,Nordeste,Diego,5,3500.0,17500.0
+176,2025-10-21,Mesa,Móveis,Centro-Oeste,Diego,1,700.0,700.0
+383,2025-10-22,Notebook,Eletrônicos,Nordeste,Bruno,9,3500.0,31500.0
+98,2025-10-23,Notebook,Eletrônicos,Nordeste,Carla,7,3500.0,24500.0
+449,2025-10-23,Mesa,Móveis,Centro-Oeste,Bruno,6,700.0,4200.0
+179,2025-10-23,Monitor,Eletrônicos,Norte,Bruno,2,1200.0,2400.0
+472,2025-10-23,Cadeira Gamer,Móveis,Nordeste,Ana,10,1100.0,11000.0
+60,2025-10-24,Mouse,Acessórios,Sul,Ana,1,80.0,80.0
+390,2025-10-25,Mouse,Acessórios,Centro-Oeste,Bruno,2,80.0,160.0
+83,2025-10-26,Notebook,Eletrônicos,Sul,Bruno,6,3500.0,21000.0
+490,2025-10-28,Notebook,Eletrônicos,Nordeste,Bruno,10,3500.0,35000.0
+198,2025-10-28,Cadeira Gamer,Móveis,Norte,Carla,10,1100.0,11000.0
+219,2025-10-28,Cadeira Gamer,Móveis,Sul,Diego,5,1100.0,5500.0
+6,2025-10-29,Mouse,Acessórios,Centro-Oeste,Ana,8,80.0,640.0
+467,2025-10-31,Cadeira Gamer,Móveis,Centro-Oeste,Elisa,5,1100.0,5500.0
+65,2025-11-01,Mouse,Acessórios,Norte,Elisa,10,80.0,800.0
+193,2025-11-01,Mesa,Móveis,Sul,Carla,5,700.0,3500.0
+471,2025-11-02,Mesa,Móveis,Sudeste,Carla,1,700.0,700.0
+401,2025-11-05,Notebook,Eletrônicos,Nordeste,Elisa,7,3500.0,24500.0
+107,2025-11-07,Monitor,Eletrônicos,Centro-Oeste,Diego,10,1200.0,12000.0
+249,2025-11-07,Mesa,Móveis,Centro-Oeste,Bruno,4,700.0,2800.0
+248,2025-11-07,Mesa,Móveis,Sudeste,Carla,1,700.0,700.0
+33,2025-11-08,Mesa,Móveis,Nordeste,Bruno,9,700.0,6300.0
+263,2025-11-09,Headset,Acessórios,Nordeste,Ana,6,250.0,1500.0
+238,2025-11-09,Mouse,Acessórios,Sudeste,Elisa,2,80.0,160.0
+481,2025-11-09,Teclado,Acessórios,Sudeste,Bruno,5,150.0,750.0
+119,2025-11-10,Mesa,Móveis,Sul,Diego,8,700.0,5600.0
+477,2025-11-10,Monitor,Eletrônicos,Sudeste,Ana,9,1200.0,10800.0
+269,2025-11-12,Mesa,Móveis,Sudeste,Carla,8,700.0,5600.0
+250,2025-11-14,Cadeira Gamer,Móveis,Centro-Oeste,Bruno,4,1100.0,4400.0
+184,2025-11-14,Teclado,Acessórios,Norte,Elisa,10,150.0,1500.0
+304,2025-11-15,Mesa,Móveis,Sul,Elisa,9,700.0,6300.0
+101,2025-11-16,Cadeira Gamer,Móveis,Centro-Oeste,Ana,6,1100.0,6600.0
+251,2025-11-18,Cadeira Gamer,Móveis,Norte,Carla,2,1100.0,2200.0
+337,2025-11-20,Monitor,Eletrônicos,Centro-Oeste,Carla,8,1200.0,9600.0
+232,2025-11-20,Notebook,Eletrônicos,Centro-Oeste,Bruno,4,3500.0,14000.0
+330,2025-11-21,Notebook,Eletrônicos,Norte,Elisa,9,3500.0,31500.0
+80,2025-11-23,Teclado,Acessórios,Centro-Oeste,Bruno,3,150.0,450.0
+261,2025-11-23,Headset,Acessórios,Centro-Oeste,Ana,7,250.0,1750.0
+240,2025-11-23,Mouse,Acessórios,Centro-Oeste,Diego,8,80.0,640.0
+175,2025-11-23,Cadeira Gamer,Móveis,Sudeste,Ana,3,1100.0,3300.0
+335,2025-11-26,Monitor,Eletrônicos,Sul,Carla,10,1200.0,12000.0
+354,2025-11-26,Headset,Acessórios,Centro-Oeste,Bruno,7,250.0,1750.0
+495,2025-11-27,Teclado,Acessórios,Norte,Ana,5,150.0,750.0
+163,2025-11-27,Cadeira Gamer,Móveis,Sudeste,Diego,8,1100.0,8800.0
+375,2025-11-29,Teclado,Acessórios,Centro-Oeste,Bruno,2,150.0,300.0
+5,2025-11-29,Headset,Acessórios,Sul,Diego,4,250.0,1000.0
+153,2025-11-30,Mouse,Acessórios,Centro-Oeste,Elisa,9,80.0,720.0
+454,2025-12-01,Monitor,Eletrônicos,Sudeste,Carla,10,1200.0,12000.0
+397,2025-12-02,Teclado,Acessórios,Centro-Oeste,Carla,1,150.0,150.0
+305,2025-12-03,Notebook,Eletrônicos,Centro-Oeste,Ana,10,3500.0,35000.0
+66,2025-12-03,Notebook,Eletrônicos,Sul,Elisa,7,3500.0,24500.0
+92,2025-12-04,Mouse,Acessórios,Nordeste,Diego,1,80.0,80.0
+109,2025-12-04,Monitor,Eletrônicos,Norte,Carla,3,1200.0,3600.0
+299,2025-12-07,Monitor,Eletrônicos,Sudeste,Ana,6,1200.0,7200.0
+46,2025-12-09,Mouse,Acessórios,Sudeste,Bruno,5,80.0,400.0
+50,2025-12-11,Monitor,Eletrônicos,Norte,Ana,1,1200.0,1200.0
+230,2025-12-12,Mesa,Móveis,Sul,Diego,6,700.0,4200.0
+108,2025-12-12,Monitor,Eletrônicos,Nordeste,Elisa,8,1200.0,9600.0
+258,2025-12-13,Mouse,Acessórios,Sudeste,Elisa,4,80.0,320.0
+348,2025-12-14,Mesa,Móveis,Sul,Ana,6,700.0,4200.0
+316,2025-12-14,Notebook,Eletrônicos,Sul,Diego,5,3500.0,17500.0
+237,2025-12-16,Monitor,Eletrônicos,Nordeste,Bruno,10,1200.0,12000.0
+29,2025-12-16,Cadeira Gamer,Móveis,Sul,Carla,2,1100.0,2200.0
+148,2025-12-17,Notebook,Eletrônicos,Sul,Ana,5,3500.0,17500.0
+243,2025-12-20,Teclado,Acessórios,Centro-Oeste,Diego,7,150.0,1050.0
+229,2025-12-21,Teclado,Acessórios,Sudeste,Ana,10,150.0,1500.0
+203,2025-12-22,Teclado,Acessórios,Sudeste,Carla,7,150.0,1050.0
+125,2025-12-22,Mouse,Acessórios,Nordeste,Bruno,7,80.0,560.0
+234,2025-12-22,Monitor,Eletrônicos,Centro-Oeste,Ana,3,1200.0,3600.0
+416,2025-12-22,Headset,Acessórios,Sudeste,Bruno,5,250.0,1250.0
+103,2025-12-23,Teclado,Acessórios,Centro-Oeste,Elisa,7,150.0,1050.0
+392,2025-12-23,Mesa,Móveis,Sudeste,Bruno,8,700.0,5600.0
+128,2025-12-23,Monitor,Eletrônicos,Norte,Elisa,10,1200.0,12000.0
+489,2025-12-23,Teclado,Acessórios,Centro-Oeste,Bruno,9,150.0,1350.0
+7,2025-12-24,Mesa,Móveis,Sudeste,Carla,3,700.0,2100.0
+264,2025-12-25,Cadeira Gamer,Móveis,Centro-Oeste,Diego,8,1100.0,8800.0
+246,2025-12-25,Headset,Acessórios,Centro-Oeste,Ana,5,250.0,1250.0
+160,2025-12-26,Teclado,Acessórios,Centro-Oeste,Elisa,10,150.0,1500.0
+16,2025-12-26,Mouse,Acessórios,Norte,Elisa,5,80.0,400.0
+306,2025-12-26,Mouse,Acessórios,Centro-Oeste,Carla,5,80.0,400.0
+483,2025-12-27,Teclado,Acessórios,Nordeste,Diego,5,150.0,750.0
+415,2025-12-27,Mesa,Móveis,Sudeste,Bruno,5,700.0,3500.0
+73,2025-12-27,Monitor,Eletrônicos,Centro-Oeste,Elisa,9,1200.0,10800.0
+224,2025-12-28,Cadeira Gamer,Móveis,Sudeste,Diego,8,1100.0,8800.0
+189,2025-12-28,Mouse,Acessórios,Centro-Oeste,Diego,5,80.0,400.0
+353,2025-12-29,Mouse,Acessórios,Norte,Carla,10,80.0,800.0
+152,2025-12-29,Teclado,Acessórios,Nordeste,Diego,8,150.0,1200.0
+211,2025-12-30,Mesa,Móveis,Nordeste,Carla,4,700.0,2800.0
+369,2025-12-31,Headset,Acessórios,Sul,Ana,2,250.0,500.0
+420,2025-12-31,Teclado,Acessórios,Nordeste,Carla,3,150.0,450.0

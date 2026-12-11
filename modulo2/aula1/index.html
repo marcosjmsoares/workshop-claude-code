@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verdadeiro ou Falso: Claude Code</title>
+  <meta name="description" content="Quiz Verdadeiro ou Falso sobre o Claude Code para treinamentos e workshops.">
+  <script>
+    // Aplica o tema antes da pintura para evitar flash. Lógica completa em js/app.js.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('ccquiz.theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">Verdadeiro ou Falso <span class="brand-accent">· Claude Code</span></span>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+      <span aria-hidden="true" id="theme-icon">🌙</span>
+      <span id="theme-label">Tema escuro</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- Carregando -->
+    <section id="screen-loading" class="screen" aria-busy="true">
+      <p class="muted">Carregando perguntas…</p>
+    </section>
+
+    <!-- Erro -->
+    <section id="screen-error" class="screen card" hidden>
+      <h1 id="error-title" tabindex="-1">Ops! Algo deu errado</h1>
+      <p id="error-message"></p>
+      <div id="error-help">
+        <pre class="code"><code>python -m http.server 8000</code></pre>
+        <p class="muted">Depois, abra <strong>http://localhost:8000</strong> no navegador.</p>
+      </div>
+    </section>
+
+    <!-- Início -->
+    <section id="screen-start" class="screen" hidden>
+      <div class="hero">
+        <h1>Quanto você sabe sobre o Claude Code?</h1>
+        <p class="lead">Teste seus conhecimentos com afirmações de <strong>Verdadeiro ou Falso</strong>, do nível de negócio até automação avançada.</p>
+        <ul class="rules">
+          <li><strong id="rule-count">10</strong> perguntas sorteadas por partida</li>
+          <li><strong id="rule-time">20 s</strong> para responder cada uma</li>
+          <li>Responda com <kbd>V</kbd> ou <kbd>F</kbd> e avance com <kbd>Enter</kbd></li>
+        </ul>
+      </div>
+      <h2 class="section-title">Escolha seu nível</h2>
+      <div class="levels" id="levels"></div>
+    </section>
+
+    <!-- Pergunta -->
+    <section id="screen-question" class="screen" hidden>
+      <div class="status">
+        <span id="q-level" class="pill"></span>
+        <span id="q-progress-text" class="status-text"></span>
+        <span class="status-text">Pontos: <strong id="q-score">0</strong></span>
+      </div>
+      <div class="progress" aria-hidden="true"><div id="q-progress-bar" class="progress-fill"></div></div>
+
+      <div class="card question-card">
+        <div class="timer" id="timer">
+          <span class="timer-number" id="timer-number" aria-hidden="true">20</span>
+          <div class="timer-track" aria-hidden="true"><div class="timer-fill" id="timer-fill"></div></div>
+          <span class="sr-only" id="timer-announcer" aria-live="polite"></span>
+        </div>
+
+        <p id="q-statement" class="statement" tabindex="-1"></p>
+
+        <div class="answers">
+          <button type="button" class="answer answer-true" id="btn-true">
+            <span>Verdadeiro</span><kbd aria-hidden="true">V</kbd>
+          </button>
+          <button type="button" class="answer answer-false" id="btn-false">
+            <span>Falso</span><kbd aria-hidden="true">F</kbd>
+          </button>
+        </div>
+
+        <div id="feedback" class="feedback" aria-live="polite">
+          <div id="feedback-body" hidden>
+            <p id="feedback-title" class="feedback-title"></p>
+            <p id="feedback-explanation"></p>
+            <p><a id="feedback-link" target="_blank" rel="noopener noreferrer">Saiba mais na documentação ↗</a></p>
+          </div>
+        </div>
+        <div class="next-row">
+          <button type="button" id="btn-next" class="btn btn-primary" hidden>Próxima</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultado -->
+    <section id="screen-result" class="screen" hidden>
+      <div class="card result-card">
+        <p id="r-level" class="pill"></p>
+        <p class="result-score"><span id="r-score" tabindex="-1"></span></p>
+        <p id="r-percent" class="result-percent"></p>
+        <p id="r-message" class="result-message"></p>
+        <p id="r-record" class="record" hidden>🏆 Novo recorde neste nível!</p>
+        <div class="result-actions">
+          <button type="button" id="btn-again" class="btn btn-primary">Jogar novamente</button>
+          <button type="button" id="btn-levels" class="btn btn-secondary">Escolher outro nível</button>
+        </div>
+      </div>
+      <h2 class="section-title">Revisão</h2>
+      <ol id="review" class="review"></ol>
+    </section>
+  </main>
+
+  <script>
+    // Via file:// o navegador bloqueia ES Modules e fetch; mostra a orientação sem depender de js/app.js.
+    if (location.protocol === 'file:') {
+      document.getElementById('screen-loading').hidden = true;
+      document.getElementById('screen-error').hidden = false;
+      document.getElementById('error-message').textContent =
+        'Este quiz precisa ser aberto por um servidor local (não funciona abrindo o arquivo direto do disco). ' +
+        'Na pasta do projeto, rode o comando abaixo:';
+    }
+  </script>
+</body>
+</html>

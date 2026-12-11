@@ -1,0 +1,306 @@
+/* Folha de caderno quadriculado. As cores do canvas ficam em COLORS (game.js): mantenha em sincronia. */
+:root {
+  --paper: #f8fbff;
+  --sheet: #ffffff;
+  --grid: #dbe7f3;
+  --margin: #ef9aa6;
+  --ink: #1f3d6b;
+  --ink-soft: #5d7396;
+  --marker: #2e9e6b;
+  --fruit: #ff8a3d;
+  --note: #fff2a1;
+  --cell: 24px;
+
+  --hand: "Caveat", "Segoe Print", cursive;
+  --text: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: var(--cell) var(--cell);
+}
+
+/* Linha vermelha de margem do caderno */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 56px;
+  width: 2px;
+  background: var(--margin);
+  pointer-events: none;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px 48px 96px;
+}
+
+h1 {
+  margin: 0 0 28px;
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: clamp(2.75rem, 7vw, 4rem);
+  line-height: 1;
+}
+
+/* Grifado com marca-texto */
+h1 span {
+  background: linear-gradient(transparent 58%, var(--note) 58%, var(--note) 92%, transparent 92%);
+  padding: 0 6px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+/* ---------- Tabuleiro ---------- */
+
+.board-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid var(--ink);
+  border-radius: 3px;
+  background: var(--sheet);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(248, 251, 255, 0.6);
+}
+
+.overlay[hidden] { display: none; }
+
+/* Post-it colado no tabuleiro */
+.note {
+  width: min(100%, 300px);
+  padding: 20px 22px 22px;
+  background: var(--note);
+  transform: rotate(-1.5deg);
+  box-shadow: 0 10px 18px -12px rgba(31, 61, 107, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.note p { margin: 0; }
+
+.overlay-title {
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+/* ---------- Controles ---------- */
+
+button, input { font: inherit; color: inherit; }
+
+button {
+  background: var(--ink);
+  color: var(--sheet);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { background: #2b5491; border-color: #2b5491; }
+
+:focus-visible {
+  outline: 3px solid var(--fruit);
+  outline-offset: 2px;
+}
+
+.save-form { display: flex; flex-wrap: wrap; gap: 10px; width: 100%; }
+.save-form[hidden] { display: none; }
+
+.save-form input {
+  flex: 1 1 140px;
+  min-width: 0;
+  padding: 2px 4px;
+  font-family: var(--hand);
+  font-size: 1.6rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--ink);
+}
+
+.save-form input::placeholder { color: var(--ink-soft); }
+
+#start-btn[hidden] { display: none; }
+
+kbd {
+  font-family: inherit;
+  font-size: 0.875em;
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+  padding: 0 5px;
+}
+
+.touch-controls {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.touch-controls div { display: flex; gap: 8px; }
+
+.touch-controls button {
+  width: 64px;
+  height: 52px;
+  padding: 0;
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+@media (hover: none) {
+  .touch-controls { display: flex; }
+}
+
+/* ---------- Placar ---------- */
+
+.side { display: flex; flex-direction: column; gap: 24px; }
+
+.scoreboard {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 32px;
+}
+
+.scoreboard dt { color: var(--ink-soft); font-size: 0.95rem; }
+
+.scoreboard dd {
+  margin: 0;
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+#score { color: var(--marker); }
+
+.bump { display: inline-block; animation: bump 0.25s ease; }
+@keyframes bump { 50% { transform: scale(1.25) rotate(-4deg); } }
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.dots { display: flex; gap: 6px; }
+
+.dots i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--fruit);
+}
+
+.dots i.on { background: var(--fruit); }
+
+.help {
+  margin: 0;
+  max-width: 44ch;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+/* ---------- Ranking ---------- */
+
+.ranking h2 {
+  margin: 0;
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.ranking ol {
+  margin: 0;
+  padding: 0 0 0 28px;
+  max-width: 360px;
+}
+
+/* Linhas pautadas: cada posição ocupa uma linha da folha */
+.ranking li {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--grid);
+}
+
+.ranking li::marker { color: var(--ink-soft); font-weight: 700; }
+.ranking li:first-child strong { color: var(--marker); }
+.ranking li.empty { list-style: none; margin-left: -28px; color: var(--ink-soft); }
+.ranking .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ranking .meta { color: var(--ink-soft); font-size: 0.85em; margin-left: 6px; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Responsivo ---------- */
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: minmax(0, 480px); gap: 32px; }
+  .app { padding-left: 80px; }
+}
+
+@media (max-width: 560px) {
+  body::before { display: none; }
+  .app { padding: 24px 16px 40px; }
+  h1 { margin-bottom: 20px; }
+  .scoreboard { gap: 24px; }
+  .scoreboard dd { font-size: 2.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bump { animation: none; }
+}

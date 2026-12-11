@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "streamlit",
+      "runtimeExecutable": "C:/Users/marcosjm/.pyenv/pyenv-win/versions/3.12.1/python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "app.py", "--server.headless", "true", "--server.port", "8510", "--server.address", "localhost"],
+      "port": 8510,
+      "autoPort": false
+    }
+  ]
+}

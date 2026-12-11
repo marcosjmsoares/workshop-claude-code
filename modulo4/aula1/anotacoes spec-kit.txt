@@ -1,0 +1,30 @@
+Spec-Driven Development
+https://github.com/github/spec-kit
+https://github.github.io/spec-kit/quickstart.html
+https://github.github.io/spec-kit/installation.html
+
+
+comando instalar= pip install git+https://github.com/github/spec-kit.git
+
+atualizar = python.exe -m pip install --upgrade pip
+
+criar projeto = specify init NOMEPROJETO
+-escolha a IA que vc utiliza.
+
+marcar opção SH (Posix shell (bash/zsh))
+
+comando speckit-constitution = cria um arquivo constitution.md que é como se fosse a constituição da minha aplicação. 
+                               Este arquivo define as regras, princípios e restrições que o projeto deve seguir.
+
+comando speckit-specify =  cria um arquivo .specify que é um arquivo de configuração do speckit
+
+comando speckit-clarify =  cria um arquivo /speckit-clarify.
+                           Este arquivo contém perguntas e respostas para refinar o projeto.
+    
+comando speckit-plan = cria o plano de ação para criar o software/ambiente
+
+comando speckit-tasks = lista todas as tarefas que precisam ser feitas para criar o software/ambiente 
+
+comando speckit-implement = executa as tarefas seguindo a ordem das tasks, criando os arquivos, pastas e código.
+
+--exemplo de projeto a serem criados

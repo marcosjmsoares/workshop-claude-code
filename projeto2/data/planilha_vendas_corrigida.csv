@@ -1,0 +1,30 @@
+﻿ID Pedido,Nome do Cliente,Região,Representante,Data do Pedido,Receita,Produto,Status,Observações,Pendências
+1003,Pedro Oliveira,Sul,Bruno Carvalho,2024-01-05,8900.00,Hardware,Fechado Ganho,cliente recorrente,
+1001,João Silva,Sudeste,Sara Jorge,2024-01-15,4320.00,Licença de Software,Fechado Ganho,,
+1002,Maria Souza,Sudeste,Sara Jorge,2024-01-22,1150.00,Consultoria,Fechado Ganho,,
+1004,Emília Dias,Centro-Oeste,Tomás Bastos,2024-02-03,2200.00,Licença de Software,Fechado Perdido,,
+1006,Carlos Ribeiro,Centro-Oeste,Tomás Bastos,2024-02-14,3750.00,Consultoria,Fechado Ganho,,
+1007,Linda Nunes,Centro-Oeste,Tomás Bastos,2024-02-20,990.00,Hardware,Fechado Perdido,,
+1008,Jaime Torres,Nordeste,Raquel Verde,2024-03-03,12400.00,Pacote Empresarial,Fechado Ganho,,
+1009,Priscila Pinto,Sul,Bruno Carvalho,2024-03-10,,Licença de Software,Fechado Ganho,,Receita ausente
+1010,Kevin Barros,Norte,Sara Jorge,2024-03-15,2100.00,Consultoria,Fechado Ganho,,
+1011,Susana Hall,Centro-Oeste,Tomás Bastos,2024-03-22,5600.00,Licença de Software,Fechado Ganho,,
+1012,Dérico Mendes,Nordeste,Raquel Verde,2024-04-01,3300.00,Hardware,Fechado Ganho,,
+1013,Tânia Braga,Sul,Bruno Carvalho,2024-04-08,1800.00,Consultoria,Fechado Perdido,,
+1014,Jaime Torres,Nordeste,Raquel Verde,2024-04-12,12400.00,Pacote Empresarial,Fechado Ganho,,Possível duplicata do pedido 1008 - confirmar
+1015,Nina Prado,Norte,Sara Jorge,2024-04-19,7250.00,Licença de Software,Fechado Ganho,,
+1016,Gabriel Stein,Sul,Bruno Carvalho,2024-04-25,4100.00,Hardware,Fechado Ganho,,
+1017,Emília Dias,Centro-Oeste,Tomás Bastos,2024-05-02,2200.00,Licença de Software,Fechado Perdido,,Possível duplicata do pedido 1004 - confirmar
+1018,Raquel Quintana,Nordeste,Raquel Verde,2024-05-09,9800.00,Pacote Empresarial,Fechado Ganho,,
+1019,Tomé Neves,Sul,Bruno Carvalho,2024-05-17,660.00,Consultoria,Fechado Ganho,,
+1020,Patrícia Leme,Norte,Sara Jorge,2024-05-23,3400.00,Licença de Software,Fechado Ganho,,
+1021,Vítor Reis,Centro-Oeste,Tomás Bastos,2024-06-02,,Consultoria,Fechado Ganho,,Receita ausente
+1022,Carina Valente,Norte,Sara Jorge,2024-06-10,5100.00,Licença de Software,Fechado Ganho,,
+1023,Breno Tavares,Sul,Bruno Carvalho,2024-06-18,2900.00,Hardware,Fechado Perdido,,
+1024,Samanta Coelho,Nordeste,Raquel Verde,2024-06-25,8700.00,Pacote Empresarial,Fechado Ganho,,
+1025,Linda Nunes,Centro-Oeste,Tomás Bastos,2024-06-28,990.00,Hardware,Fechado Ganho,,Possível duplicata do pedido 1007 - confirmar
+1026,Priscila Pinto,Sul,Bruno Carvalho,2024-07-04,3200.00,Licença de Software,Fechado Ganho,,
+1027,Daniel Parente,Norte,Sara Jorge,2024-07-11,1450.00,Consultoria,Fechado Ganho,,
+1028,Mônica Belo,Nordeste,Raquel Verde,2024-07-19,6600.00,Licença de Software,Fechado Ganho,,
+1029,Carlos Ribeiro,Centro-Oeste,Tomás Bastos,2024-07-26,3750.00,Consultoria,Fechado Ganho,,Possível duplicata do pedido 1006 - confirmar
+1030,Fábio Duarte,Sul,Bruno Carvalho,2024-08-02,4800.00,Hardware,Fechado Ganho,,

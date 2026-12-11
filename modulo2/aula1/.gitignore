@@ -1,0 +1,6 @@
+# Variáveis de ambiente (segredos): nunca versionar
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.local_example
